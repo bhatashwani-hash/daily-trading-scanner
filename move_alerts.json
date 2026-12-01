@@ -1,101 +1,101 @@
 {
- "run_time_ist": "2026-12-01 04:52 AM IST",
+ "run_time_ist": "2026-12-02 04:42 AM IST",
  "elapsed_frac": 1.0,
  "market_open": false,
  "universe": "Nifty 500 (NSE constituents file)",
- "scanned": 499,
+ "scanned": 498,
  "params": {
   "target_move": 0.1,
   "fwd_window_sessions": 10,
   "min_atr_pct": 1.2
  },
  "validation": {
-  "setup_days": 2462,
-  "setup_hits": 641,
-  "setup_hit_rate": 0.2604,
-  "confirm_days": 1266,
-  "confirm_hits": 337,
-  "confirm_hit_rate": 0.2662,
-  "base_days": 93852,
-  "base_hit_rate": 0.1887,
+  "setup_days": 2477,
+  "setup_hits": 644,
+  "setup_hit_rate": 0.26,
+  "confirm_days": 1269,
+  "confirm_hits": 339,
+  "confirm_hit_rate": 0.2671,
+  "base_days": 94148,
+  "base_hit_rate": 0.1884,
   "lift": 1.38,
-  "confirm_lift": 1.41,
+  "confirm_lift": 1.42,
   "variants": [
    {
     "name": "ignition (hi-ATR + rvol>=2.5 up)",
-    "days": 2462,
-    "hits": 641,
-    "hit_rate": 0.2604,
+    "days": 2477,
+    "hits": 644,
+    "hit_rate": 0.26,
     "lift": 1.38
    },
    {
     "name": "ignition + uptrend",
-    "days": 1266,
-    "hits": 337,
-    "hit_rate": 0.2662,
-    "lift": 1.41
+    "days": 1269,
+    "hits": 339,
+    "hit_rate": 0.2671,
+    "lift": 1.42
    },
    {
     "name": "coil",
-    "days": 2088,
-    "hits": 364,
-    "hit_rate": 0.1743,
-    "lift": 0.92
+    "days": 2071,
+    "hits": 365,
+    "hit_rate": 0.1762,
+    "lift": 0.94
    },
    {
     "name": "coil+breakout",
-    "days": 146,
-    "hits": 24,
-    "hit_rate": 0.1644,
-    "lift": 0.87
+    "days": 147,
+    "hits": 25,
+    "hit_rate": 0.1701,
+    "lift": 0.9
    },
    {
     "name": "rvol>=2.5 up day",
-    "days": 3535,
-    "hits": 768,
-    "hit_rate": 0.2173,
-    "lift": 1.15
+    "days": 3542,
+    "hits": 771,
+    "hit_rate": 0.2177,
+    "lift": 1.16
    },
    {
     "name": "rvol>=2.5 up + uptrend",
-    "days": 1641,
-    "hits": 363,
-    "hit_rate": 0.2212,
-    "lift": 1.17
+    "days": 1636,
+    "hits": 365,
+    "hit_rate": 0.2231,
+    "lift": 1.18
    },
    {
     "name": "rvol>=2 breakout",
-    "days": 1914,
-    "hits": 412,
-    "hit_rate": 0.2153,
-    "lift": 1.14
+    "days": 1915,
+    "hits": 414,
+    "hit_rate": 0.2162,
+    "lift": 1.15
    },
    {
     "name": "near 52w-high + rvol>=2",
-    "days": 1974,
-    "hits": 387,
-    "hit_rate": 0.196,
-    "lift": 1.04
+    "days": 1965,
+    "hits": 388,
+    "hit_rate": 0.1975,
+    "lift": 1.05
    },
    {
     "name": "accumulation>=1.6",
-    "days": 31085,
-    "hits": 5940,
+    "days": 31192,
+    "hits": 5960,
     "hit_rate": 0.1911,
     "lift": 1.01
    },
    {
     "name": "squeeze p<=10 alone",
-    "days": 8252,
-    "hits": 1316,
+    "days": 8218,
+    "hits": 1311,
     "hit_rate": 0.1595,
     "lift": 0.85
    },
    {
     "name": "high-ATR name (>=3%)",
-    "days": 56597,
-    "hits": 13673,
-    "hit_rate": 0.2416,
+    "days": 56886,
+    "hits": 13713,
+    "hit_rate": 0.2411,
     "lift": 1.28
    }
   ],
