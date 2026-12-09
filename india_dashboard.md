@@ -1,64 +1,55 @@
 # 🇮🇳 Indian Stocks Dashboard — High RVOL & Breakouts
 
-**Run time:** Tuesday, December 08, 2026 09:27 PM IST  
+**Run time:** Wednesday, December 09, 2026 11:57 PM IST  
 **Market status:** market CLOSED — full-day data from the last session  
 **Universe:** Nifty 200 (NSE constituents file) · 200 scanned  
 **RVOL** = today's volume ÷ (20-day avg volume × fraction of session elapsed)
 
-## 🚀 High RVOL + Breakout (10)
+## 🚀 High RVOL + Breakout (11)
 
 | Stock | Price ₹ | % Chg | RVOL | Breakout | Off 52W Low |
 |---|---:|---:|---:|---|---:|
-| BHARATFORG | 1,967.2 | 🟢 +6.80% | **8.6x** | 20D High | 47% |
-| SRF | 2,722.4 | 🟢 +3.81% | **4.9x** | 20D High | 25% |
-| FORTIS | 885.8 | 🟢 +1.70% | **4.1x** | 20D High | 26% |
-| INFY | 1,228.9 | 🟢 +0.57% | **2.1x** | 20D High | 28% |
-| MAZDOCK | 1,948.0 | 🟢 +0.41% | **1.9x** | 20D High | 16% |
-| LTM | 4,546.8 | 🟢 +1.71% | **1.9x** | 20D High | 30% |
-| BANKINDIA | 176.1 | 🟢 +0.44% | **1.9x** | 52W High | 42% |
-| HCLTECH | 1,555.0 | 🟢 +2.84% | **1.8x** | 20D High | 54% |
-| VBL | 446.9 | 🟢 +2.64% | **1.6x** | 20D High | 18% |
-| HINDUNILVR | 2,253.3 | 🟢 +1.14% | **1.6x** | 20D High | 29% |
+| ETERNAL | 402.4 | 🟢 +6.05% | **3.9x** | 52W High | 89% |
+| NAUKRI | 1,300.0 | 🟢 +6.78% | **3.5x** | 20D High | 44% |
+| DMART | 3,585.0 | 🟢 +2.63% | **2.7x** | 20D High | 16% |
+| MAHABANK | 105.7 | 🟢 +5.57% | **2.7x** | 52W High | 96% |
+| MOTILALOFS | 1,279.5 | 🟢 +4.46% | **2.4x** | 52W High | 108% |
+| HCLTECH | 1,604.6 | 🟢 +3.19% | **2.3x** | 20D High | 59% |
+| YESBANK | 18.3 | 🟢 +3.16% | **2.2x** | 20D High | 21% |
+| NYKAA | 381.4 | 🟢 +2.97% | **2.2x** | 52W High | 64% |
+| BIOCON | 394.5 | 🟢 +1.19% | **2.0x** | 20D High | 24% |
+| TECHM | 962.2 | 🟢 +0.40% | **1.7x** | 52W High | 53% |
+| MAZDOCK | 1,942.5 | 🔴 -0.28% | **1.7x** | 20D High | 15% |
 
-## 📈 Other Breakouts (29)
-
-| Stock | Price ₹ | % Chg | RVOL | Breakout | Off 52W Low |
-|---|---:|---:|---:|---|---:|
-| MAHABANK | 100.1 | 🟢 +1.23% | **1.5x** | 52W High | 86% |
-| DRREDDY | 1,446.8 | 🟢 +0.68% | **1.4x** | 52W High | 31% |
-| BOSCHLTD | 56,475.0 | 🟢 +0.31% | **1.3x** | 52W High | 99% |
-| GAIL | 201.0 | 🟢 +2.34% | **1.1x** | 52W High | 50% |
-| NYKAA | 370.4 | 🟢 +2.04% | **1.1x** | 52W High | 60% |
-| MARICO | 943.0 | 🟢 +0.13% | **0.9x** | 52W High | 34% |
-| HAL | 5,505.0 | 🟢 +1.10% | **0.9x** | 52W High | 59% |
-| AUROPHARMA | 1,890.7 | 🔴 -1.27% | **0.8x** | 52W High | 72% |
-| 360ONE | 1,249.0 | 🟢 +1.71% | **0.8x** | 52W High | 40% |
-| DIVISLAB | 12,705.0 | 🔴 -1.32% | **0.7x** | 52W High | 126% |
-| LAURUSLABS | 2,750.0 | 🔴 -0.07% | **0.7x** | 52W High | 200% |
-| ETERNAL | 379.4 | 🟢 +0.11% | **0.7x** | 52W High | 78% |
-| MANKIND | 2,773.8 | 🟢 +0.87% | **0.6x** | 52W High | 45% |
-| MCX | 4,116.0 | 🟢 +1.08% | **0.6x** | 52W High | 112% |
-| APOLLOHOSP | 9,350.0 | 🟢 +0.02% | **0.5x** | 52W High | 40% |
-| COFORGE | 2,268.5 | 🟢 +0.73% | **0.5x** | 52W High | 126% |
-| MEESHO | 274.8 | 🟢 +2.27% | **0.4x** | 52W High | 119% |
-| BIOCON | 389.8 | 🟢 +2.55% | **1.5x** | 20D High | 22% |
-| DIXON | 13,666.0 | 🟢 +1.40% | **1.3x** | 20D High | 42% |
-| TCS | 2,667.1 | 🟢 +0.09% | **1.1x** | 20D High | 36% |
-| WIPRO | 202.4 | 🟢 +0.73% | **1.1x** | 20D High | 29% |
-| APARINDS | 15,661.0 | 🟢 +1.54% | **1.0x** | 20D High | 131% |
-| CIPLA | 1,498.9 | 🟢 +0.73% | **1.0x** | 20D High | 30% |
-| PERSISTENT | 6,425.0 | 🟢 +0.37% | **0.9x** | 20D High | 52% |
-| HDFCBANK | 870.9 | 🟢 +0.22% | **0.8x** | 20D High | 30% |
-
-_...and 4 more breakouts not shown._
-
-## 🔊 High RVOL (≥2x), No Breakout Yet (6)
+## 📈 Other Breakouts (18)
 
 | Stock | Price ₹ | % Chg | RVOL | Breakout | Off 52W Low |
 |---|---:|---:|---:|---|---:|
-| ADANIPOWER | 186.9 | 🔴 -5.47% | **71.8x** | — | 46% |
-| CONCOR | 408.0 | 🔴 -0.73% | **3.3x** | — | 1% |
-| BEL | 409.2 | 🔴 -2.77% | **2.7x** | — | 15% |
-| TECHM | 958.5 | 🔴 -0.48% | **2.6x** | — | 52% |
-| CHOLAFIN | 1,759.5 | 🟢 +2.49% | **2.1x** | — | 35% |
-| GODREJPROP | 1,873.1 | 🟢 +4.58% | **2.0x** | — | 31% |
+| 360ONE | 1,285.0 | 🟢 +2.88% | **1.2x** | 52W High | 44% |
+| GLENMARK | 3,058.0 | 🟢 +2.45% | **1.1x** | 52W High | 66% |
+| BANKINDIA | 181.6 | 🟢 +3.12% | **1.1x** | 52W High | 47% |
+| INDHOTEL | 920.9 | 🟢 +1.81% | **1.1x** | 52W High | 64% |
+| MCX | 4,146.9 | 🟢 +0.75% | **1.1x** | 52W High | 113% |
+| BOSCHLTD | 56,900.0 | 🟢 +0.75% | **1.1x** | 52W High | 100% |
+| GAIL | 198.5 | 🔴 -1.24% | **0.8x** | 52W High | 48% |
+| COFORGE | 2,278.0 | 🟢 +0.42% | **0.3x** | 52W High | 126% |
+| MEESHO | 274.1 | 🔴 -0.22% | **0.2x** | 52W High | 118% |
+| TCS | 2,693.0 | 🟢 +0.97% | **1.5x** | 20D High | 38% |
+| BDL | 1,127.4 | 🟢 +0.08% | **1.4x** | 20D High | 16% |
+| WIPRO | 204.3 | 🟢 +0.95% | **1.4x** | 20D High | 30% |
+| POLICYBZR | 1,230.0 | 🟢 +2.62% | **1.1x** | 20D High | 34% |
+| APARINDS | 15,817.0 | 🟢 +1.00% | **1.1x** | 20D High | 133% |
+| LTM | 4,570.0 | 🟢 +0.51% | **1.1x** | 20D High | 30% |
+| BSE | 4,114.5 | 🟢 +1.64% | **1.0x** | 20D High | 63% |
+| PERSISTENT | 6,425.0 | ⚪ +0.00% | **0.9x** | 20D High | 52% |
+| BANKBARODA | 294.5 | 🟢 +0.70% | **0.7x** | 20D High | 32% |
+
+## 🔊 High RVOL (≥2x), No Breakout Yet (5)
+
+| Stock | Price ₹ | % Chg | RVOL | Breakout | Off 52W Low |
+|---|---:|---:|---:|---|---:|
+| SWIGGY | 182.3 | 🟢 +4.36% | **6.5x** | — | 8% |
+| ADANIPOWER | 185.7 | 🔴 -0.66% | **6.4x** | — | 45% |
+| ADANIENSOL | 1,290.0 | 🔴 -4.03% | **2.7x** | — | 61% |
+| DIXON | 12,895.0 | 🔴 -5.64% | **2.4x** | — | 34% |
+| UPL | 551.8 | 🔴 -2.34% | **2.2x** | — | 16% |
