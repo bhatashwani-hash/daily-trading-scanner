@@ -1,5 +1,5 @@
 {
- "run_time_ist": "2026-12-12 08:48 AM IST",
+ "run_time_ist": "2026-12-15 03:11 AM IST",
  "elapsed_frac": 1.0,
  "market_open": false,
  "universe": "Nifty 500 (NSE constituents file)",
@@ -10,93 +10,93 @@
   "min_atr_pct": 1.2
  },
  "validation": {
-  "setup_days": 2551,
-  "setup_hits": 643,
-  "setup_hit_rate": 0.2521,
-  "confirm_days": 1320,
+  "setup_days": 2550,
+  "setup_hits": 642,
+  "setup_hit_rate": 0.2518,
+  "confirm_days": 1319,
   "confirm_hits": 342,
-  "confirm_hit_rate": 0.2591,
-  "base_days": 94600,
-  "base_hit_rate": 0.1876,
-  "lift": 1.34,
-  "confirm_lift": 1.38,
+  "confirm_hit_rate": 0.2593,
+  "base_days": 94124,
+  "base_hit_rate": 0.1886,
+  "lift": 1.33,
+  "confirm_lift": 1.37,
   "variants": [
    {
     "name": "ignition (hi-ATR + rvol>=2.5 up)",
-    "days": 2551,
-    "hits": 643,
-    "hit_rate": 0.2521,
-    "lift": 1.34
+    "days": 2550,
+    "hits": 642,
+    "hit_rate": 0.2518,
+    "lift": 1.33
    },
    {
     "name": "ignition + uptrend",
-    "days": 1320,
+    "days": 1319,
     "hits": 342,
-    "hit_rate": 0.2591,
-    "lift": 1.38
+    "hit_rate": 0.2593,
+    "lift": 1.37
    },
    {
     "name": "coil",
-    "days": 2114,
-    "hits": 380,
-    "hit_rate": 0.1798,
-    "lift": 0.96
+    "days": 2116,
+    "hits": 387,
+    "hit_rate": 0.1829,
+    "lift": 0.97
    },
    {
     "name": "coil+breakout",
-    "days": 139,
-    "hits": 25,
-    "hit_rate": 0.1799,
-    "lift": 0.96
+    "days": 141,
+    "hits": 26,
+    "hit_rate": 0.1844,
+    "lift": 0.98
    },
    {
     "name": "rvol>=2.5 up day",
-    "days": 3452,
-    "hits": 738,
-    "hit_rate": 0.2138,
+    "days": 3423,
+    "hits": 735,
+    "hit_rate": 0.2147,
     "lift": 1.14
    },
    {
     "name": "rvol>=2.5 up + uptrend",
-    "days": 1659,
+    "days": 1643,
     "hits": 361,
-    "hit_rate": 0.2176,
+    "hit_rate": 0.2197,
     "lift": 1.16
    },
    {
     "name": "rvol>=2 breakout",
-    "days": 1911,
+    "days": 1884,
     "hits": 402,
-    "hit_rate": 0.2104,
-    "lift": 1.12
+    "hit_rate": 0.2134,
+    "lift": 1.13
    },
    {
     "name": "near 52w-high + rvol>=2",
-    "days": 1914,
-    "hits": 378,
-    "hit_rate": 0.1975,
-    "lift": 1.05
+    "days": 1867,
+    "hits": 376,
+    "hit_rate": 0.2014,
+    "lift": 1.07
    },
    {
     "name": "accumulation>=1.6",
-    "days": 32316,
-    "hits": 6134,
-    "hit_rate": 0.1898,
+    "days": 32271,
+    "hits": 6138,
+    "hit_rate": 0.1902,
     "lift": 1.01
    },
    {
     "name": "squeeze p<=10 alone",
-    "days": 8830,
-    "hits": 1441,
-    "hit_rate": 0.1632,
+    "days": 8940,
+    "hits": 1464,
+    "hit_rate": 0.1638,
     "lift": 0.87
    },
    {
     "name": "high-ATR name (>=3%)",
-    "days": 60725,
-    "hits": 14332,
-    "hit_rate": 0.236,
-    "lift": 1.26
+    "days": 61259,
+    "hits": 14438,
+    "hit_rate": 0.2357,
+    "lift": 1.25
    }
   ],
   "definition": "hit = high reaches +10% above the signal close within the next 10 sessions (past 1y; base rate is matched to the same price/ATR gates)"
