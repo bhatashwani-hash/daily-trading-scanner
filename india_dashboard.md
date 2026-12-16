@@ -1,55 +1,44 @@
 # 🇮🇳 Indian Stocks Dashboard — High RVOL & Breakouts
 
-**Run time:** Wednesday, December 16, 2026 06:16 AM IST  
+**Run time:** Wednesday, December 16, 2026 09:08 PM IST  
 **Market status:** market CLOSED — full-day data from the last session  
-**Universe:** Nifty 200 (NSE constituents file) · 199 scanned  
+**Universe:** Nifty 200 (NSE constituents file) · 200 scanned  
 **RVOL** = today's volume ÷ (20-day avg volume × fraction of session elapsed)
 
-## 🚀 High RVOL + Breakout (5)
+## 🚀 High RVOL + Breakout (6)
 
 | Stock | Price ₹ | % Chg | RVOL | Breakout | Off 52W Low |
 |---|---:|---:|---:|---|---:|
-| SWIGGY | 204.2 | 🔴 -5.99% | **3.0x** | 20D High | 21% |
-| BIOCON | 411.0 | 🟢 +1.03% | **2.5x** | 20D High | 29% |
-| SUNPHARMA | 1,991.0 | 🟢 +3.32% | **1.9x** | 20D High | 27% |
-| GLENMARK | 2,953.9 | 🔴 -2.18% | **1.8x** | 52W High | 61% |
-| TATACOMM | 1,884.3 | 🟢 +8.64% | **1.7x** | 20D High | 44% |
+| SIEMENS | 3,765.0 | 🟢 +1.71% | **3.4x** | 20D High | 34% |
+| LT | 4,290.0 | 🟢 +0.68% | **2.3x** | 20D High | 32% |
+| GLENMARK | 3,125.2 | 🟢 +1.37% | **2.3x** | 52W High | 70% |
+| SUNPHARMA | 2,084.3 | 🟢 +2.04% | **2.1x** | 52W High | 33% |
+| HINDPETRO | 390.5 | 🔴 -1.00% | **1.8x** | 20D High | 30% |
+| SWIGGY | 219.3 | 🟢 +1.51% | **1.7x** | 20D High | 30% |
 
-## 📈 Other Breakouts (18)
-
-| Stock | Price ₹ | % Chg | RVOL | Breakout | Off 52W Low |
-|---|---:|---:|---:|---|---:|
-| 360ONE | 1,285.0 | 🟢 +1.98% | **1.2x** | 52W High | 44% |
-| APOLLOHOSP | 9,440.0 | 🟢 +0.85% | **1.2x** | 52W High | 41% |
-| BOSCHLTD | 57,700.0 | 🟢 +1.41% | **1.1x** | 52W High | 103% |
-| MOTILALOFS | 1,309.5 | 🟢 +1.09% | **1.0x** | 52W High | 113% |
-| MANKIND | 2,805.0 | 🟢 +2.21% | **1.0x** | 52W High | 47% |
-| CIPLA | 1,508.5 | 🟢 +0.84% | **1.0x** | 52W High | 31% |
-| INDIGO | 5,742.0 | 🔴 -1.34% | **1.0x** | 52W High | 47% |
-| MARICO | 940.0 | 🔴 -1.34% | **0.9x** | 52W High | 33% |
-| MAHABANK | 104.0 | 🔴 -2.97% | **0.8x** | 52W High | 91% |
-| LAURUSLABS | 2,775.0 | 🟢 +1.87% | **0.8x** | 52W High | 203% |
-| AXISBANK | 1,462.9 | 🔴 -0.31% | **0.7x** | 52W High | 27% |
-| ETERNAL | 405.3 | 🔴 -0.66% | **0.6x** | 52W High | 91% |
-| ZYDUSLIFE | 1,254.6 | 🔴 -0.02% | **0.5x** | 52W High | 50% |
-| COFORGE | 2,286.5 | 🟢 +0.77% | **0.2x** | 52W High | 127% |
-| HDFCAMC | 2,758.0 | 🟢 +2.81% | **1.1x** | 20D High | 28% |
-| HDFCBANK | 875.0 | 🟢 +0.85% | **1.0x** | 20D High | 31% |
-| PIDILITIND | 1,644.7 | 🟢 +0.41% | **0.7x** | 20D High | 32% |
-| BEL | 424.4 | 🟢 +0.81% | **0.7x** | 20D High | 20% |
-
-## 🔊 High RVOL (≥2x), No Breakout Yet (9)
+## 📈 Other Breakouts (10)
 
 | Stock | Price ₹ | % Chg | RVOL | Breakout | Off 52W Low |
 |---|---:|---:|---:|---|---:|
-| PATANJALI | 354.0 | 🟢 +6.13% | **7.2x** | — | 10% |
-| JUBLFOOD | 409.5 | 🔴 -1.31% | **5.0x** | — | 3% |
-| VMM | 83.2 | 🟢 +0.18% | **4.1x** | — | 3% |
-| MPHASIS | 2,420.0 | 🟢 +0.79% | **3.8x** | — | 23% |
-| MOTHERSON | 167.8 | 🔴 -0.89% | **2.9x** | — | 63% |
-| GAIL | 200.9 | 🔴 -0.42% | **2.6x** | — | 50% |
-| SUPREMEIND | 3,032.4 | 🔴 -0.67% | **2.6x** | — | 1% |
-| RADICO | 4,605.0 | 🔴 -0.98% | **2.3x** | — | 85% |
-| LT | 4,175.5 | 🟢 +0.29% | **2.1x** | — | 28% |
+| TORNTPHARM | 5,184.5 | 🟢 +1.53% | **1.3x** | 52W High | 42% |
+| LAURUSLABS | 2,662.0 | 🔴 -5.82% | **1.3x** | 52W High | 190% |
+| MANKIND | 2,806.0 | 🔴 -0.57% | **1.1x** | 52W High | 47% |
+| ETERNAL | 407.0 | 🔴 -0.40% | **0.9x** | 52W High | 91% |
+| DIVISLAB | 12,602.0 | 🔴 -2.46% | **0.9x** | 52W High | 124% |
+| APOLLOHOSP | 9,566.0 | 🔴 -0.11% | **0.8x** | 52W High | 43% |
+| CIPLA | 1,508.4 | 🔴 -0.96% | **0.7x** | 52W High | 31% |
+| ABB | 7,448.0 | 🟢 +0.19% | **0.9x** | 20D High | 63% |
+| MAXHEALTH | 1,106.5 | 🟢 +0.92% | **0.9x** | 20D High | 39% |
+| ENRIN | 3,405.0 | 🔴 -0.15% | **0.8x** | 20D High | 61% |
 
-**No data (1):** AUROPHARMA
+## 🔊 High RVOL (≥2x), No Breakout Yet (7)
+
+| Stock | Price ₹ | % Chg | RVOL | Breakout | Off 52W Low |
+|---|---:|---:|---:|---|---:|
+| MAHABANK | 94.8 | 🔴 -9.03% | **7.5x** | — | 75% |
+| PATANJALI | 330.0 | 🟢 +0.15% | **3.7x** | — | 4% |
+| CONCOR | 403.1 | 🟢 +0.99% | **3.4x** | — | 1% |
+| MOTHERSON | 168.4 | 🔴 -0.37% | **2.8x** | — | 64% |
+| RADICO | 4,395.0 | 🔴 -0.11% | **2.6x** | — | 76% |
+| AUBANK | 956.5 | 🔴 -0.02% | **2.2x** | — | 15% |
+| LTF | 265.6 | 🔴 -0.58% | **2.1x** | — | 16% |
