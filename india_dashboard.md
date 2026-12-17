@@ -1,44 +1,39 @@
 # 🇮🇳 Indian Stocks Dashboard — High RVOL & Breakouts
 
-**Run time:** Wednesday, December 16, 2026 09:08 PM IST  
+**Run time:** Thursday, December 17, 2026 04:45 PM IST  
 **Market status:** market CLOSED — full-day data from the last session  
 **Universe:** Nifty 200 (NSE constituents file) · 200 scanned  
 **RVOL** = today's volume ÷ (20-day avg volume × fraction of session elapsed)
 
-## 🚀 High RVOL + Breakout (6)
+## 🚀 High RVOL + Breakout (5)
 
 | Stock | Price ₹ | % Chg | RVOL | Breakout | Off 52W Low |
 |---|---:|---:|---:|---|---:|
-| SIEMENS | 3,765.0 | 🟢 +1.71% | **3.4x** | 20D High | 34% |
-| LT | 4,290.0 | 🟢 +0.68% | **2.3x** | 20D High | 32% |
-| GLENMARK | 3,125.2 | 🟢 +1.37% | **2.3x** | 52W High | 70% |
-| SUNPHARMA | 2,084.3 | 🟢 +2.04% | **2.1x** | 52W High | 33% |
-| HINDPETRO | 390.5 | 🔴 -1.00% | **1.8x** | 20D High | 30% |
-| SWIGGY | 219.3 | 🟢 +1.51% | **1.7x** | 20D High | 30% |
+| SIEMENS | 3,807.0 | 🟢 +1.12% | **13.3x** | 20D High | 35% |
+| ZYDUSLIFE | 1,333.5 | 🟢 +6.41% | **4.6x** | 52W High | 60% |
+| ABB | 7,540.0 | 🟢 +1.24% | **2.7x** | 20D High | 65% |
+| GLENMARK | 3,291.0 | 🟢 +5.31% | **2.6x** | 52W High | 79% |
+| LUPIN | 2,202.1 | 🟢 +2.38% | **2.0x** | 20D High | 16% |
 
-## 📈 Other Breakouts (10)
-
-| Stock | Price ₹ | % Chg | RVOL | Breakout | Off 52W Low |
-|---|---:|---:|---:|---|---:|
-| TORNTPHARM | 5,184.5 | 🟢 +1.53% | **1.3x** | 52W High | 42% |
-| LAURUSLABS | 2,662.0 | 🔴 -5.82% | **1.3x** | 52W High | 190% |
-| MANKIND | 2,806.0 | 🔴 -0.57% | **1.1x** | 52W High | 47% |
-| ETERNAL | 407.0 | 🔴 -0.40% | **0.9x** | 52W High | 91% |
-| DIVISLAB | 12,602.0 | 🔴 -2.46% | **0.9x** | 52W High | 124% |
-| APOLLOHOSP | 9,566.0 | 🔴 -0.11% | **0.8x** | 52W High | 43% |
-| CIPLA | 1,508.4 | 🔴 -0.96% | **0.7x** | 52W High | 31% |
-| ABB | 7,448.0 | 🟢 +0.19% | **0.9x** | 20D High | 63% |
-| MAXHEALTH | 1,106.5 | 🟢 +0.92% | **0.9x** | 20D High | 39% |
-| ENRIN | 3,405.0 | 🔴 -0.15% | **0.8x** | 20D High | 61% |
-
-## 🔊 High RVOL (≥2x), No Breakout Yet (7)
+## 📈 Other Breakouts (5)
 
 | Stock | Price ₹ | % Chg | RVOL | Breakout | Off 52W Low |
 |---|---:|---:|---:|---|---:|
-| MAHABANK | 94.8 | 🔴 -9.03% | **7.5x** | — | 75% |
-| PATANJALI | 330.0 | 🟢 +0.15% | **3.7x** | — | 4% |
-| CONCOR | 403.1 | 🟢 +0.99% | **3.4x** | — | 1% |
-| MOTHERSON | 168.4 | 🔴 -0.37% | **2.8x** | — | 64% |
-| RADICO | 4,395.0 | 🔴 -0.11% | **2.6x** | — | 76% |
-| AUBANK | 956.5 | 🔴 -0.02% | **2.2x** | — | 15% |
-| LTF | 265.6 | 🔴 -0.58% | **2.1x** | — | 16% |
+| SUNPHARMA | 2,075.0 | 🔴 -0.45% | **1.3x** | 52W High | 32% |
+| APOLLOHOSP | 9,575.5 | 🟢 +0.10% | **0.7x** | 52W High | 43% |
+| BHEL | 455.7 | 🟢 +1.93% | **1.4x** | 20D High | 91% |
+| BIOCON | 430.0 | 🟢 +1.84% | **1.4x** | 20D High | 35% |
+| MAXHEALTH | 1,127.0 | 🟢 +1.85% | **0.9x** | 20D High | 41% |
+
+## 🔊 High RVOL (≥2x), No Breakout Yet (8)
+
+| Stock | Price ₹ | % Chg | RVOL | Breakout | Off 52W Low |
+|---|---:|---:|---:|---|---:|
+| PATANJALI | 313.0 | 🔴 -5.15% | **8.4x** | — | 5% |
+| VMM | 83.3 | 🟢 +6.07% | **7.8x** | — | 9% |
+| SUPREMEIND | 2,940.8 | 🔴 -1.28% | **4.8x** | — | 2% |
+| APARINDS | 15,492.0 | 🟢 +5.61% | **3.2x** | — | 129% |
+| VBL | 433.0 | 🟢 +3.89% | **3.0x** | — | 14% |
+| CGPOWER | 814.0 | 🟢 +2.78% | **2.4x** | — | 55% |
+| LTF | 263.5 | 🔴 -0.81% | **2.1x** | — | 15% |
+| MOTILALOFS | 1,286.7 | 🟢 +2.35% | **2.1x** | — | 109% |
