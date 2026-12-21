@@ -1,58 +1,43 @@
 # 🇮🇳 Indian Stocks Dashboard — High RVOL & Breakouts
 
-**Run time:** Friday, December 18, 2026 04:18 PM IST  
+**Run time:** Monday, December 21, 2026 05:51 PM IST  
 **Market status:** market CLOSED — full-day data from the last session  
 **Universe:** Nifty 200 (NSE constituents file) · 200 scanned  
 **RVOL** = today's volume ÷ (20-day avg volume × fraction of session elapsed)
 
-## 🚀 High RVOL + Breakout (10)
+## 🚀 High RVOL + Breakout (4)
 
 | Stock | Price ₹ | % Chg | RVOL | Breakout | Off 52W Low |
 |---|---:|---:|---:|---|---:|
-| BSE | 4,317.1 | 🟢 +9.21% | **4.7x** | 20D High | 71% |
-| CIPLA | 1,589.5 | 🟢 +4.54% | **4.7x** | 52W High | 38% |
-| SUNPHARMA | 2,170.8 | 🟢 +4.62% | **3.8x** | 52W High | 38% |
-| BIOCON | 435.0 | 🟢 +1.16% | **3.1x** | 20D High | 37% |
-| YESBANK | 18.6 | 🟢 +4.79% | **2.9x** | 20D High | 23% |
-| LUPIN | 2,285.0 | 🟢 +3.76% | **2.5x** | 20D High | 21% |
-| INDUSINDBK | 1,015.5 | 🟢 +3.02% | **2.5x** | 20D High | 36% |
-| GROWW | 246.1 | 🟢 +4.28% | **2.0x** | 52W High | 72% |
-| HINDALCO | 925.6 | 🟢 +1.25% | **1.6x** | 20D High | 11% |
-| NYKAA | 385.0 | 🟢 +1.56% | **1.5x** | 52W High | 66% |
+| HAL | 5,762.5 | 🟢 +3.61% | **3.9x** | 52W High | 66% |
+| GLENMARK | 3,290.0 | 🟢 +1.34% | **2.0x** | 52W High | 79% |
+| AUROPHARMA | 1,939.2 | 🟢 +0.51% | **1.7x** | 52W High | 76% |
+| BOSCHLTD | 56,600.0 | 🔴 -4.23% | **1.6x** | 52W High | 99% |
 
-## 📈 Other Breakouts (12)
+## 📈 Other Breakouts (10)
 
 | Stock | Price ₹ | % Chg | RVOL | Breakout | Off 52W Low |
 |---|---:|---:|---:|---|---:|
-| BOSCHLTD | 59,100.0 | 🟢 +1.98% | **1.5x** | 52W High | 108% |
-| ETERNAL | 410.2 | 🔴 -0.51% | **1.4x** | 52W High | 93% |
-| MARICO | 972.0 | 🟢 +1.53% | **1.4x** | 52W High | 38% |
-| MANKIND | 2,832.5 | 🟢 +0.78% | **1.4x** | 52W High | 48% |
-| KALYANKJIL | 725.8 | 🟢 +2.66% | **1.3x** | 52W High | 123% |
-| APOLLOHOSP | 9,628.0 | 🟢 +0.55% | **1.0x** | 52W High | 44% |
-| TORNTPHARM | 5,264.0 | 🟢 +1.69% | **0.9x** | 52W High | 44% |
-| COFORGE | 2,330.0 | 🟢 +3.19% | **0.4x** | 52W High | 132% |
-| BANKBARODA | 303.0 | 🟢 +4.07% | **1.4x** | 20D High | 35% |
-| LT | 4,324.8 | 🟢 +0.81% | **1.3x** | 20D High | 33% |
-| MAXHEALTH | 1,142.9 | 🟢 +1.41% | **0.8x** | 20D High | 43% |
-| BHEL | 454.8 | 🔴 -0.21% | **0.7x** | 20D High | 91% |
+| SUNPHARMA | 2,160.0 | 🔴 -0.50% | **1.2x** | 52W High | 38% |
+| EICHERMOT | 8,363.0 | 🔴 -0.57% | **0.9x** | 52W High | 31% |
+| GROWW | 241.0 | 🔴 -2.09% | **0.7x** | 52W High | 65% |
+| YESBANK | 18.5 | 🔴 -0.59% | **1.3x** | 20D High | 22% |
+| JUBLFOOD | 430.0 | 🟢 +0.14% | **1.2x** | 20D High | 8% |
+| BSE | 4,288.0 | 🔴 -0.67% | **1.1x** | 20D High | 70% |
+| BEL | 426.1 | 🟢 +1.66% | **0.9x** | 20D High | 20% |
+| LT | 4,290.0 | 🔴 -0.80% | **0.9x** | 20D High | 32% |
+| BHEL | 452.4 | 🔴 -0.52% | **0.7x** | 20D High | 90% |
+| BANKBARODA | 289.0 | 🔴 -4.64% | **0.6x** | 20D High | 29% |
 
-## 🔊 High RVOL (≥2x), No Breakout Yet (22)
+## 🔊 High RVOL (≥2x), No Breakout Yet (8)
 
 | Stock | Price ₹ | % Chg | RVOL | Breakout | Off 52W Low |
 |---|---:|---:|---:|---|---:|
-| TRENT | 3,195.9 | 🔴 -0.78% | **22.0x** | — | 47% |
-| PREMIERENE | 730.0 | 🔴 -7.22% | **21.4x** | — | 10% |
-| WAAREEENER | 2,119.0 | 🔴 -8.28% | **13.3x** | — | 2% |
-| VAML | 349.1 | 🔴 -4.34% | **10.5x** | — | 5% |
-| SHRIRAMFIN | 889.0 | 🟢 +2.00% | **8.5x** | — | 11% |
-| TATACAP | 343.5 | 🟢 +0.88% | **7.4x** | — | 16% |
-| 360ONE | 1,265.0 | 🟢 +0.16% | **4.3x** | — | 41% |
-| VMM | 82.6 | 🔴 -0.84% | **4.3x** | — | 9% |
-| NLCINDIA | 229.8 | 🟢 +6.40% | **4.0x** | — | 7% |
-| RADICO | 4,270.0 | 🔴 -3.45% | **3.5x** | — | 71% |
-| PHOENIXLTD | 2,201.4 | 🔴 -4.54% | **3.1x** | — | 50% |
-| BHARTIARTL | 2,002.4 | 🔴 -1.75% | **3.0x** | — | 16% |
-| BPCL | 297.2 | 🟢 +0.64% | **2.9x** | — | 11% |
-| AUBANK | 958.3 | 🟢 +0.14% | **2.5x** | — | 15% |
-| INDIGO | 5,582.0 | 🔴 -2.24% | **2.5x** | — | 43% |
+| ADANIENT | 2,265.8 | 🔴 -5.03% | **44.9x** | — | 29% |
+| WAAREEENER | 2,000.0 | 🔴 -5.62% | **5.0x** | — | 1% |
+| DRREDDY | 1,327.0 | 🔴 -4.24% | **3.4x** | — | 21% |
+| PATANJALI | 306.0 | 🔴 -1.73% | **2.6x** | — | 4% |
+| SOLARINDS | 19,910.0 | 🔴 -0.40% | **2.3x** | — | 68% |
+| MAZDOCK | 1,904.0 | 🟢 +2.92% | **2.1x** | — | 13% |
+| LGEINDIA | 1,664.6 | 🔴 -6.78% | **2.1x** | — | 28% |
+| VOLTAS | 1,176.3 | 🔴 -2.06% | **2.1x** | — | 26% |
