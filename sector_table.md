@@ -1,41 +1,41 @@
 # Equal-Weight Sector / Industry Group Performance
 
-**Report date:** Saturday, December 19, 2026  
-**Market status:** market CLOSED — data as of last close (2026-12-18)  
+**Report date:** Tuesday, December 22, 2026  
+**Market status:** market CLOSED — data as of last close (2026-12-21)  
 **52-Weeks** = % the current price sits above its 52-week low (strength from the low)
 
 | # | Equal Weight Industry Group | Ticker | 52-Weeks | % Daily Chg |
 |---:|---|---|---:|---:|
-| 1 | Software & Services | XSW | 52% | 🟢 +2.87% |
-| 2 | Semiconductor | XSD | 51% | 🟢 +1.29% |
-| 3 | Health Care Services | XHS | 45% | 🟢 +0.87% |
-| 4 | Technology | RSPT | 44% | 🟢 +1.69% |
-| 5 | Telecom | XTL | 37% | 🟢 +2.69% |
-| 6 | Healthcare | RSPH | 35% | 🟢 +0.43% |
-| 7 | Energy | RSPG | 35% | 🟢 +2.31% |
-| 8 | Pharmaceuticals | XPH | 35% | 🔴 -0.40% |
-| 9 | Biotech | XBI | 34% | 🔴 -1.30% |
-| 10 | Oil & Gas Exploration & Production | XOP | 32% | 🟢 +2.08% |
-| 11 | Healthcare Equipments | XHE | 26% | 🟢 +0.82% |
-| 12 | Oil & Gas Equipment & Services | XES | 23% | 🟢 +3.36% |
-| 13 | QQQ | QQQ | 22% | 🟢 +1.57% |
-| 14 | S&P 500 | RSP | 16% | 🟢 +1.16% |
-| 15 | Aerospace & Defence | XAR | 15% | 🟢 +2.62% |
-| 16 | Communication | RSPC | 15% | 🟢 +2.75% |
-| 17 | Financial | RSPF | 15% | 🟢 +1.24% |
-| 18 | Insurance | KIE | 14% | 🟢 +0.71% |
-| 19 | Consumer Staples | RSPS | 13% | 🟢 +1.06% |
-| 20 | IWM (Russell 2000) | IWM | 13% | 🟢 +0.71% |
-| 21 | Transportation | XTN | 12% | 🟢 +1.06% |
-| 22 | Materials | RSPM | 12% | 🟢 +1.17% |
-| 23 | Real Estate | RSPR | 11% | 🟢 +0.39% |
-| 24 | Retail | XRT | 11% | 🟢 +1.34% |
-| 25 | Natural Resources | GNR | 10% | 🟢 +0.97% |
-| 26 | Utilities | RSPU | 10% | 🟢 +0.47% |
-| 27 | Industrial | RSPN | 9% | 🟢 +1.27% |
-| 28 | Metal & Minings | XME | 8% | 🟢 +3.31% |
-| 29 | Consumer Discretionary | RSPD | 8% | 🟢 +1.20% |
-| 30 | China | GXC | 5% | 🟢 +0.08% |
-| 31 | Homebuilders | XHB | 4% | 🔴 -0.09% |
-| 32 | US Banks | KBE | 3% | 🟢 +0.18% |
-| 33 | Regional Banks | KRE | 2% | 🔴 -0.23% |
+| 1 | Software & Services | XSW | 52% | 🔴 -0.21% |
+| 2 | Semiconductor | XSD | 50% | 🔴 -0.70% |
+| 3 | Health Care Services | XHS | 46% | 🟢 +1.00% |
+| 4 | Technology | RSPT | 43% | 🔴 -0.14% |
+| 5 | Energy | RSPG | 37% | 🟢 +1.35% |
+| 6 | Healthcare | RSPH | 36% | 🟢 +0.51% |
+| 7 | Pharmaceuticals | XPH | 35% | 🟢 +0.10% |
+| 8 | Telecom | XTL | 34% | 🟢 +1.50% |
+| 9 | Biotech | XBI | 34% | 🔴 -0.20% |
+| 10 | Oil & Gas Exploration & Production | XOP | 33% | 🟢 +0.90% |
+| 11 | Healthcare Equipments | XHE | 26% | 🟢 +0.34% |
+| 12 | Oil & Gas Equipment & Services | XES | 23% | 🟢 +0.96% |
+| 13 | QQQ | QQQ | 23% | 🟢 +0.19% |
+| 14 | Aerospace & Defence | XAR | 18% | 🟢 +2.52% |
+| 15 | Communication | RSPC | 17% | 🟢 +1.66% |
+| 16 | S&P 500 | RSP | 16% | 🟢 +0.26% |
+| 17 | Insurance | KIE | 15% | 🟢 +0.77% |
+| 18 | Financial | RSPF | 15% | 🟢 +0.43% |
+| 19 | IWM (Russell 2000) | IWM | 13% | 🟢 +0.29% |
+| 20 | Transportation | XTN | 13% | 🟢 +0.56% |
+| 21 | Consumer Staples | RSPS | 11% | 🔴 -1.21% |
+| 22 | Real Estate | RSPR | 11% | 🟢 +0.24% |
+| 23 | Materials | RSPM | 11% | 🟢 +0.54% |
+| 24 | Utilities | RSPU | 11% | 🟢 +0.46% |
+| 25 | Natural Resources | GNR | 10% | 🟢 +0.77% |
+| 26 | Industrial | RSPN | 9% | 🟢 +0.51% |
+| 27 | Retail | XRT | 9% | 🔴 -1.34% |
+| 28 | Metal & Minings | XME | 9% | 🟢 +1.01% |
+| 29 | Consumer Discretionary | RSPD | 8% | 🔴 -0.35% |
+| 30 | China | GXC | 6% | 🟢 +0.74% |
+| 31 | Homebuilders | XHB | 4% | 🔴 -0.84% |
+| 32 | US Banks | KBE | 3% | 🟢 +0.03% |
+| 33 | Regional Banks | KRE | 2% | 🔴 -0.03% |
