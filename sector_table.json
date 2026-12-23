@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-22 02:39 UTC",
+ "generated_utc": "2026-12-23 01:20 UTC",
  "last_bar": "2026-12-21",
  "rows": [
   {
@@ -126,7 +126,7 @@
    "Equal Weight Industry Group": "Technology",
    "Ticker": "RSPT",
    "Price": 61.81999969482422,
-   "52-Weeks": 43.35453773268988,
+   "52-Weeks": 43.354550323355646,
    "% Daily Chg": -0.13569338766491645,
    "Last Bar": "2026-12-21",
    "Spark": [
@@ -166,7 +166,7 @@
    "Equal Weight Industry Group": "Energy",
    "Ticker": "RSPG",
    "Price": 104.94000244140625,
-   "52-Weeks": 36.79762247070027,
+   "52-Weeks": 36.79763599988271,
    "% Daily Chg": 1.3472444803029802,
    "Last Bar": "2026-12-21",
    "Spark": [
@@ -846,7 +846,7 @@
    "Equal Weight Industry Group": "Real Estate",
    "Ticker": "RSPR",
    "Price": 35.32899856567383,
-   "52-Weeks": 11.347200147736993,
+   "52-Weeks": 11.347186760612539,
    "% Daily Chg": 0.2440159324739161,
    "Last Bar": "2026-12-21",
    "Spark": [
@@ -886,7 +886,7 @@
    "Equal Weight Industry Group": "Materials",
    "Ticker": "RSPM",
    "Price": 37.02000045776367,
-   "52-Weeks": 11.168941418394688,
+   "52-Weeks": 11.168947896669398,
    "% Daily Chg": 0.5404560356155834,
    "Last Bar": "2026-12-21",
    "Spark": [
@@ -966,7 +966,7 @@
    "Equal Weight Industry Group": "Natural Resources",
    "Ticker": "GNR",
    "Price": 66.98999786376953,
-   "52-Weeks": 9.753063300859106,
+   "52-Weeks": 9.575641794921221,
    "% Daily Chg": 0.7671397128212496,
    "Last Bar": "2026-12-21",
    "Spark": [
@@ -1006,7 +1006,7 @@
    "Equal Weight Industry Group": "Industrial",
    "Ticker": "RSPN",
    "Price": 60.599998474121094,
-   "52-Weeks": 9.496368047987618,
+   "52-Weeks": 9.496360518318841,
    "% Daily Chg": 0.5075127912634105,
    "Last Bar": "2026-12-21",
    "Spark": [
@@ -1046,7 +1046,7 @@
    "Equal Weight Industry Group": "Retail",
    "Ticker": "XRT",
    "Price": 84.44999694824219,
-   "52-Weeks": 9.417623777969657,
+   "52-Weeks": 9.417613376161002,
    "% Daily Chg": -1.3376999312244788,
    "Last Bar": "2026-12-21",
    "Spark": [

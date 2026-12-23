@@ -1,6 +1,6 @@
 # Equal-Weight Sector / Industry Group Performance
 
-**Report date:** Tuesday, December 22, 2026  
+**Report date:** Wednesday, December 23, 2026  
 **Market status:** market CLOSED — data as of last close (2026-12-21)  
 **52-Weeks** = % the current price sits above its 52-week low (strength from the low)
 
