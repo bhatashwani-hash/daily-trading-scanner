@@ -1,6 +1,6 @@
 # 🇮🇳 Indian Stocks Dashboard — High RVOL & Breakouts
 
-**Run time:** Tuesday, December 22, 2026 05:37 PM IST  
+**Run time:** Wednesday, December 23, 2026 05:20 PM IST  
 **Market status:** market CLOSED — full-day data from the last session  
 **Universe:** Nifty 200 (NSE constituents file) · 200 scanned  
 **RVOL** = today's volume ÷ (20-day avg volume × fraction of session elapsed)
@@ -9,27 +9,27 @@
 
 | Stock | Price ₹ | % Chg | RVOL | Breakout | Off 52W Low |
 |---|---:|---:|---:|---|---:|
-| LAURUSLABS | 2,860.0 | 🟢 +6.30% | **2.7x** | 52W High | 212% |
+| BOSCHLTD | 3,270.0 | 🟢 +19.48% | **5.0x** | 52W High | 130% |
 
 ## 📈 Other Breakouts (3)
 
 | Stock | Price ₹ | % Chg | RVOL | Breakout | Off 52W Low |
 |---|---:|---:|---:|---|---:|
-| GLENMARK | 3,330.8 | 🟢 +1.24% | **1.5x** | 52W High | 81% |
-| COFORGE | 2,309.7 | 🟢 +0.03% | **0.3x** | 52W High | 130% |
-| BIOCON | 432.2 | 🔴 -0.60% | **1.4x** | 20D High | 36% |
+| LAURUSLABS | 2,881.3 | 🟢 +0.74% | **1.1x** | 52W High | 214% |
+| DIVISLAB | 12,887.0 | 🔴 -0.29% | **0.9x** | 52W High | 129% |
+| COFORGE | 2,288.0 | 🔴 -0.94% | **0.7x** | 52W High | 127% |
 
 ## 🔊 High RVOL (≥2x), No Breakout Yet (10)
 
 | Stock | Price ₹ | % Chg | RVOL | Breakout | Off 52W Low |
 |---|---:|---:|---:|---|---:|
-| WAAREEENER | 1,923.5 | 🔴 -3.82% | **4.2x** | — | 2% |
-| APARINDS | 15,200.0 | 🔴 -2.78% | **3.4x** | — | 124% |
-| ATGL | 491.8 | 🔴 -2.81% | **3.3x** | — | 6% |
-| GODREJCP | 873.5 | 🔴 -0.29% | **2.2x** | — | 13% |
-| SRF | 2,525.0 | 🔴 -4.42% | **2.2x** | — | 16% |
-| SUZLON | 31.0 | 🔴 -3.00% | **2.1x** | — | 2% |
-| NLCINDIA | 220.7 | 🔴 -1.37% | **2.1x** | — | 4% |
-| BOSCHLTD | 54,735.0 | 🔴 -3.30% | **2.1x** | — | 93% |
-| JIOFIN | 201.8 | 🔴 -1.33% | **2.0x** | — | 1% |
-| ASHOKLEY | 142.0 | 🔴 -1.42% | **2.0x** | — | 3% |
+| IREDA | 116.7 | 🟢 +6.34% | **12.8x** | — | 18% |
+| M&MFIN | 257.4 | 🟢 +0.45% | **4.6x** | — | 5% |
+| AMBUJACEM | 330.0 | 🟢 +1.95% | **3.5x** | — | 5% |
+| ATGL | 492.5 | 🟢 +0.14% | **3.0x** | — | 6% |
+| OIL | 418.5 | 🟢 +0.72% | **2.9x** | — | 8% |
+| INDIGO | 5,412.5 | 🔴 -1.11% | **2.8x** | — | 39% |
+| SRF | 2,488.9 | 🔴 -1.43% | **2.6x** | — | 14% |
+| WAAREEENER | 1,929.2 | 🟢 +0.30% | **2.5x** | — | 2% |
+| IRFC | 76.8 | 🟢 +0.50% | **2.2x** | — | 5% |
+| PHOENIXLTD | 2,300.0 | 🟢 +3.28% | **2.2x** | — | 57% |
