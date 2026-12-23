@@ -1,6 +1,6 @@
 # ⚡ Nifty 500 — 10%+ Move Alerts
 
-**Run time:** Wednesday, December 23, 2026 05:21 PM IST  
+**Run time:** Wednesday, December 23, 2026 10:43 PM IST  
 **Market status:** market CLOSED — full-day data from the last session  
 **Universe:** Nifty 500 (NSE constituents file) · 499 stocks with usable data  
 
@@ -23,9 +23,9 @@
 | rvol>=2.5 up + uptrend | 1688 | 370 | 21.9% | 1.17x |
 | rvol>=2 breakout | 1951 | 414 | 21.2% | 1.13x |
 | near 52w-high + rvol>=2 | 1917 | 381 | 19.9% | 1.06x |
-| accumulation>=1.6 | 33060 | 6200 | 18.8% | 1.0x |
+| accumulation>=1.6 | 33059 | 6199 | 18.8% | 1.0x |
 | squeeze p<=10 alone | 9078 | 1487 | 16.4% | 0.87x |
-| high-ATR name (>=3%) | 63791 | 14792 | 23.2% | 1.24x |
+| high-ATR name (>=3%) | 63791 | 14791 | 23.2% | 1.24x |
 
 </details>
 
