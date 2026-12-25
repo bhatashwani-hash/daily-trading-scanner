@@ -1,31 +1,31 @@
 {
- "run_time_ist": "2026-12-25 05:18 PM IST",
+ "run_time_ist": "2026-12-25 10:43 PM IST",
  "elapsed_frac": 1.0,
  "market_open": false,
  "universe": "Nifty 500 (NSE constituents file)",
- "scanned": 498,
+ "scanned": 499,
  "params": {
   "target_move": 0.1,
   "fwd_window_sessions": 10,
   "min_atr_pct": 1.2
  },
  "validation": {
-  "setup_days": 2665,
+  "setup_days": 2667,
   "setup_hits": 662,
-  "setup_hit_rate": 0.2484,
+  "setup_hit_rate": 0.2482,
   "confirm_days": 1355,
   "confirm_hits": 349,
   "confirm_hit_rate": 0.2576,
-  "base_days": 94958,
-  "base_hit_rate": 0.1877,
+  "base_days": 95153,
+  "base_hit_rate": 0.1875,
   "lift": 1.32,
   "confirm_lift": 1.37,
   "variants": [
    {
     "name": "ignition (hi-ATR + rvol>=2.5 up)",
-    "days": 2665,
+    "days": 2667,
     "hits": 662,
-    "hit_rate": 0.2484,
+    "hit_rate": 0.2482,
     "lift": 1.32
    },
    {
@@ -37,9 +37,9 @@
    },
    {
     "name": "coil",
-    "days": 2207,
+    "days": 2213,
     "hits": 399,
-    "hit_rate": 0.1808,
+    "hit_rate": 0.1803,
     "lift": 0.96
    },
    {
@@ -51,23 +51,23 @@
    },
    {
     "name": "rvol>=2.5 up day",
-    "days": 3517,
+    "days": 3525,
     "hits": 752,
-    "hit_rate": 0.2138,
+    "hit_rate": 0.2133,
     "lift": 1.14
    },
    {
     "name": "rvol>=2.5 up + uptrend",
-    "days": 1678,
+    "days": 1680,
     "hits": 369,
-    "hit_rate": 0.2199,
+    "hit_rate": 0.2196,
     "lift": 1.17
    },
    {
     "name": "rvol>=2 breakout",
-    "days": 1950,
+    "days": 1952,
     "hits": 414,
-    "hit_rate": 0.2123,
+    "hit_rate": 0.2121,
     "lift": 1.13
    },
    {
@@ -79,23 +79,23 @@
    },
    {
     "name": "accumulation>=1.6",
-    "days": 32927,
-    "hits": 6192,
-    "hit_rate": 0.1881,
+    "days": 33016,
+    "hits": 6195,
+    "hit_rate": 0.1876,
     "lift": 1.0
    },
    {
     "name": "squeeze p<=10 alone",
-    "days": 9085,
-    "hits": 1481,
+    "days": 9106,
+    "hits": 1484,
     "hit_rate": 0.163,
     "lift": 0.87
    },
    {
     "name": "high-ATR name (>=3%)",
-    "days": 63926,
-    "hits": 14808,
-    "hit_rate": 0.2316,
+    "days": 64028,
+    "hits": 14817,
+    "hit_rate": 0.2314,
     "lift": 1.23
    }
   ],

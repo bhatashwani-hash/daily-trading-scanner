@@ -1,13 +1,13 @@
 # ⚡ Nifty 500 — 10%+ Move Alerts
 
-**Run time:** Friday, December 25, 2026 05:18 PM IST  
+**Run time:** Friday, December 25, 2026 10:43 PM IST  
 **Market status:** market CLOSED — full-day data from the last session  
-**Universe:** Nifty 500 (NSE constituents file) · 498 stocks with usable data  
+**Universe:** Nifty 500 (NSE constituents file) · 499 stocks with usable data  
 
 > **Strategy (calibrated on this universe):** high-energy names (typical ATR ≥3%/day)
 > showing volume-surge ignition (RVOL ≥2.5x on an up day), plus trend, levels
 > (20-day-high break, 52-week-high proximity) and accumulation.
-> **Self-check (past 1y, matched base rate 19%):** ignition days hit +10% within 10 sessions **25%** of the time (662/2665, **1.32x lift**); inside an uptrend 26% (349/1355, 1.37x).
+> **Self-check (past 1y, matched base rate 19%):** ignition days hit +10% within 10 sessions **25%** of the time (662/2667, **1.32x lift**); inside an uptrend 26% (349/1355, 1.37x).
 > Entry idea: buy strength through the Trigger (prior 20-day high) with volume;
 > stop ≈ −4%; target +10%. Not investment advice.
 
@@ -15,17 +15,17 @@
 
 | Signal | Days | Hits | Hit rate | Lift |
 |---|---:|---:|---:|---:|
-| ignition (hi-ATR + rvol>=2.5 up) | 2665 | 662 | 24.8% | 1.32x |
+| ignition (hi-ATR + rvol>=2.5 up) | 2667 | 662 | 24.8% | 1.32x |
 | ignition + uptrend | 1355 | 349 | 25.8% | 1.37x |
-| coil | 2207 | 399 | 18.1% | 0.96x |
+| coil | 2213 | 399 | 18.0% | 0.96x |
 | coil+breakout | 148 | 27 | 18.2% | 0.97x |
-| rvol>=2.5 up day | 3517 | 752 | 21.4% | 1.14x |
-| rvol>=2.5 up + uptrend | 1678 | 369 | 22.0% | 1.17x |
-| rvol>=2 breakout | 1950 | 414 | 21.2% | 1.13x |
+| rvol>=2.5 up day | 3525 | 752 | 21.3% | 1.14x |
+| rvol>=2.5 up + uptrend | 1680 | 369 | 22.0% | 1.17x |
+| rvol>=2 breakout | 1952 | 414 | 21.2% | 1.13x |
 | near 52w-high + rvol>=2 | 1913 | 379 | 19.8% | 1.06x |
-| accumulation>=1.6 | 32927 | 6192 | 18.8% | 1.0x |
-| squeeze p<=10 alone | 9085 | 1481 | 16.3% | 0.87x |
-| high-ATR name (>=3%) | 63926 | 14808 | 23.2% | 1.23x |
+| accumulation>=1.6 | 33016 | 6195 | 18.8% | 1.0x |
+| squeeze p<=10 alone | 9106 | 1484 | 16.3% | 0.87x |
+| high-ATR name (>=3%) | 64028 | 14817 | 23.1% | 1.23x |
 
 </details>
 
