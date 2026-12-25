@@ -1,31 +1,31 @@
 {
- "run_time_ist": "2026-12-24 10:44 PM IST",
+ "run_time_ist": "2026-12-25 05:18 PM IST",
  "elapsed_frac": 1.0,
  "market_open": false,
  "universe": "Nifty 500 (NSE constituents file)",
- "scanned": 499,
+ "scanned": 498,
  "params": {
   "target_move": 0.1,
   "fwd_window_sessions": 10,
   "min_atr_pct": 1.2
  },
  "validation": {
-  "setup_days": 2667,
+  "setup_days": 2665,
   "setup_hits": 662,
-  "setup_hit_rate": 0.2482,
+  "setup_hit_rate": 0.2484,
   "confirm_days": 1355,
   "confirm_hits": 349,
   "confirm_hit_rate": 0.2576,
-  "base_days": 95151,
-  "base_hit_rate": 0.1875,
+  "base_days": 94958,
+  "base_hit_rate": 0.1877,
   "lift": 1.32,
   "confirm_lift": 1.37,
   "variants": [
    {
     "name": "ignition (hi-ATR + rvol>=2.5 up)",
-    "days": 2667,
+    "days": 2665,
     "hits": 662,
-    "hit_rate": 0.2482,
+    "hit_rate": 0.2484,
     "lift": 1.32
    },
    {
@@ -37,9 +37,9 @@
    },
    {
     "name": "coil",
-    "days": 2213,
+    "days": 2207,
     "hits": 399,
-    "hit_rate": 0.1803,
+    "hit_rate": 0.1808,
     "lift": 0.96
    },
    {
@@ -51,23 +51,23 @@
    },
    {
     "name": "rvol>=2.5 up day",
-    "days": 3525,
+    "days": 3517,
     "hits": 752,
-    "hit_rate": 0.2133,
+    "hit_rate": 0.2138,
     "lift": 1.14
    },
    {
     "name": "rvol>=2.5 up + uptrend",
-    "days": 1680,
+    "days": 1678,
     "hits": 369,
-    "hit_rate": 0.2196,
+    "hit_rate": 0.2199,
     "lift": 1.17
    },
    {
     "name": "rvol>=2 breakout",
-    "days": 1952,
+    "days": 1950,
     "hits": 414,
-    "hit_rate": 0.2121,
+    "hit_rate": 0.2123,
     "lift": 1.13
    },
    {
@@ -79,23 +79,23 @@
    },
    {
     "name": "accumulation>=1.6",
-    "days": 33016,
-    "hits": 6196,
-    "hit_rate": 0.1877,
+    "days": 32927,
+    "hits": 6192,
+    "hit_rate": 0.1881,
     "lift": 1.0
    },
    {
     "name": "squeeze p<=10 alone",
-    "days": 9106,
-    "hits": 1484,
+    "days": 9085,
+    "hits": 1481,
     "hit_rate": 0.163,
     "lift": 0.87
    },
    {
     "name": "high-ATR name (>=3%)",
-    "days": 64028,
-    "hits": 14818,
-    "hit_rate": 0.2314,
+    "days": 63926,
+    "hits": 14808,
+    "hit_rate": 0.2316,
     "lift": 1.23
    }
   ],
@@ -166,7 +166,7 @@
    "% Chg": 14.890302391597887,
    "Score": 70,
    "Tier": "READY",
-   "RVOL": 121.79,
+   "RVOL": 121.8,
    "ATR %": 3.61,
    "Squeeze %ile": 57,
    "To 20D High %": -6.7,
@@ -1218,7 +1218,7 @@
    "% Chg": -2.964218951814176,
    "Score": 54,
    "Tier": "WATCH",
-   "RVOL": 0.21,
+   "RVOL": 0.22,
    "ATR %": 4.16,
    "Squeeze %ile": 43,
    "To 20D High %": 4.1,
@@ -1328,7 +1328,7 @@
    "% Chg": 6.355954168324638,
    "Score": 52,
    "Tier": "WATCH",
-   "RVOL": 7.37,
+   "RVOL": 7.38,
    "ATR %": 3.57,
    "Squeeze %ile": 40,
    "To 20D High %": 7.04,
@@ -1876,7 +1876,7 @@
    "% Chg": -0.8160794405640986,
    "Score": 52,
    "Tier": "WATCH",
-   "RVOL": 0.48,
+   "RVOL": 0.47,
    "ATR %": 3.13,
    "Squeeze %ile": 66,
    "To 20D High %": 1.68,
@@ -2420,7 +2420,7 @@
    "% Chg": 1.2043157805098457,
    "Score": 49,
    "Tier": "WATCH",
-   "RVOL": 0.83,
+   "RVOL": 0.82,
    "ATR %": 2.86,
    "Squeeze %ile": 67,
    "To 20D High %": -0.62,
@@ -2962,7 +2962,7 @@
    "% Chg": 5.827937095282146,
    "Score": 47,
    "Tier": "WATCH",
-   "RVOL": 2.16,
+   "RVOL": 2.14,
    "ATR %": 2.82,
    "Squeeze %ile": 75,
    "To 20D High %": 8.57,
@@ -2973,7 +2973,7 @@
    "Stop (-4%)": 549.12,
    "Reasons": [
     "energetic name (typical ATR 2.8%/day)",
-    "volume 2.2x average on an up day",
+    "volume 2.1x average on an up day",
     "uptrend: price > rising 50-DMA > 200-DMA"
    ],
    "Spark": [
@@ -3072,7 +3072,7 @@
    "% Chg": -1.056338028169014,
    "Score": 47,
    "Tier": "WATCH",
-   "RVOL": 0.4,
+   "RVOL": 0.39,
    "ATR %": 2.61,
    "Squeeze %ile": 12,
    "To 20D High %": 1.95,
