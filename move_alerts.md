@@ -1,6 +1,6 @@
 # ⚡ Nifty 500 — 10%+ Move Alerts
 
-**Run time:** Tuesday, December 29, 2026 06:36 PM IST  
+**Run time:** Tuesday, December 29, 2026 11:26 PM IST  
 **Market status:** market CLOSED — full-day data from the last session  
 **Universe:** Nifty 500 (NSE constituents file) · 499 stocks with usable data  
 
@@ -11,7 +11,7 @@
 > Entry idea: buy strength through the Trigger (prior 20-day high) with volume;
 > stop ≈ −4%; target +10%. Not investment advice.
 
-<details><summary>Signal research: hit rate of each candidate signal (past 1y, +10% within 10 sessions, matched base 18.8%)</summary>
+<details><summary>Signal research: hit rate of each candidate signal (past 1y, +10% within 10 sessions, matched base 18.7%)</summary>
 
 | Signal | Days | Hits | Hit rate | Lift |
 |---|---:|---:|---:|---:|
@@ -23,9 +23,9 @@
 | rvol>=2.5 up + uptrend | 1685 | 367 | 21.8% | 1.16x |
 | rvol>=2 breakout | 1946 | 413 | 21.2% | 1.13x |
 | near 52w-high + rvol>=2 | 1913 | 378 | 19.8% | 1.05x |
-| accumulation>=1.6 | 32921 | 6188 | 18.8% | 1.0x |
+| accumulation>=1.6 | 32921 | 6187 | 18.8% | 1.0x |
 | squeeze p<=10 alone | 9134 | 1470 | 16.1% | 0.86x |
-| high-ATR name (>=3%) | 64440 | 14854 | 23.1% | 1.23x |
+| high-ATR name (>=3%) | 64440 | 14853 | 23.1% | 1.23x |
 
 </details>
 

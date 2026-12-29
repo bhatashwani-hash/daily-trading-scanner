@@ -1,5 +1,5 @@
 {
- "run_time_ist": "2026-12-29 06:36 PM IST",
+ "run_time_ist": "2026-12-29 11:26 PM IST",
  "elapsed_frac": 1.0,
  "market_open": false,
  "universe": "Nifty 500 (NSE constituents file)",
@@ -17,7 +17,7 @@
   "confirm_hits": 347,
   "confirm_hit_rate": 0.2553,
   "base_days": 95163,
-  "base_hit_rate": 0.1875,
+  "base_hit_rate": 0.1874,
   "lift": 1.32,
   "confirm_lift": 1.36,
   "variants": [
@@ -80,8 +80,8 @@
    {
     "name": "accumulation>=1.6",
     "days": 32921,
-    "hits": 6188,
-    "hit_rate": 0.188,
+    "hits": 6187,
+    "hit_rate": 0.1879,
     "lift": 1.0
    },
    {
@@ -94,7 +94,7 @@
    {
     "name": "high-ATR name (>=3%)",
     "days": 64440,
-    "hits": 14854,
+    "hits": 14853,
     "hit_rate": 0.2305,
     "lift": 1.23
    }
