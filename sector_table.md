@@ -1,6 +1,6 @@
 # Equal-Weight Sector / Industry Group Performance
 
-**Report date:** Tuesday, December 29, 2026  
+**Report date:** Wednesday, December 30, 2026  
 **Market status:** market CLOSED — data as of last close (2026-12-28)  
 **52-Weeks** = % the current price sits above its 52-week low (strength from the low)
 
@@ -10,14 +10,14 @@
 | 2 | Health Care Services | XHS | 45% | 🔴 -0.43% |
 | 3 | Semiconductor | XSD | 42% | 🔴 -0.29% |
 | 4 | Technology | RSPT | 42% | 🔴 -0.11% |
-| 5 | Energy | RSPG | 39% | 🔴 -0.09% |
+| 5 | Energy | RSPG | 38% | 🔴 -0.09% |
 | 6 | Healthcare | RSPH | 38% | 🔴 -0.20% |
 | 7 | Oil & Gas Exploration & Production | XOP | 36% | 🔴 -0.32% |
 | 8 | Pharmaceuticals | XPH | 33% | 🔴 -1.48% |
 | 9 | Biotech | XBI | 32% | 🔴 -1.17% |
 | 10 | Telecom | XTL | 31% | 🔴 -0.95% |
 | 11 | Healthcare Equipments | XHE | 26% | 🔴 -1.06% |
-| 12 | Oil & Gas Equipment & Services | XES | 24% | 🟢 +0.18% |
+| 12 | Oil & Gas Equipment & Services | XES | 23% | 🟢 +0.18% |
 | 13 | QQQ | QQQ | 23% | 🔴 -0.32% |
 | 14 | Communication | RSPC | 19% | 🔴 -0.67% |
 | 15 | Insurance | KIE | 18% | 🟢 +0.31% |
@@ -31,7 +31,7 @@
 | 23 | Metal & Minings | XME | 13% | 🟢 +0.51% |
 | 24 | IWM (Russell 2000) | IWM | 13% | 🔴 -0.32% |
 | 25 | Utilities | RSPU | 13% | 🔴 -0.18% |
-| 26 | Natural Resources | GNR | 12% | 🟢 +0.23% |
+| 26 | Natural Resources | GNR | 11% | 🟢 +0.23% |
 | 27 | Industrial | RSPN | 11% | 🟢 +0.03% |
 | 28 | Retail | XRT | 10% | 🟢 +0.22% |
 | 29 | Consumer Discretionary | RSPD | 9% | 🔴 -0.11% |

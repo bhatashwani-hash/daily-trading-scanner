@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29 03:41 UTC",
+ "generated_utc": "2026-12-30 01:51 UTC",
  "last_bar": "2026-12-28",
  "rows": [
   {
@@ -86,7 +86,7 @@
    "Equal Weight Industry Group": "Semiconductor",
    "Ticker": "XSD",
    "Price": 430.1600036621094,
-   "52-Weeks": 41.91773658432346,
+   "52-Weeks": 41.917750751193154,
    "% Daily Chg": -0.28974756945576763,
    "Last Bar": "2026-12-28",
    "Spark": [
@@ -126,7 +126,7 @@
    "Equal Weight Industry Group": "Technology",
    "Ticker": "RSPT",
    "Price": 61.150001525878906,
-   "52-Weeks": 41.800889910855375,
+   "52-Weeks": 41.80087745664583,
    "% Daily Chg": -0.11434121762243048,
    "Last Bar": "2026-12-28",
    "Spark": [
@@ -166,7 +166,7 @@
    "Equal Weight Industry Group": "Energy",
    "Ticker": "RSPG",
    "Price": 107.44000244140625,
-   "52-Weeks": 38.903035102613515,
+   "52-Weeks": 38.27229896567962,
    "% Daily Chg": -0.0929872356981311,
    "Last Bar": "2026-12-28",
    "Spark": [
@@ -366,7 +366,7 @@
    "Equal Weight Industry Group": "Telecom",
    "Ticker": "XTL",
    "Price": 197.97000122070312,
-   "52-Weeks": 30.977887658689816,
+   "52-Weeks": 30.798076392276357,
    "% Daily Chg": -0.9506148711167842,
    "Last Bar": "2026-12-28",
    "Spark": [
@@ -446,7 +446,7 @@
    "Equal Weight Industry Group": "Oil & Gas Equipment & Services",
    "Ticker": "XES",
    "Price": 99.37999725341797,
-   "52-Weeks": 24.15288023194822,
+   "52-Weeks": 23.254012007033182,
    "% Daily Chg": 0.18145192612223246,
    "Last Bar": "2026-12-28",
    "Spark": [
@@ -566,7 +566,7 @@
    "Equal Weight Industry Group": "Insurance",
    "Ticker": "KIE",
    "Price": 62.189998626708984,
-   "52-Weeks": 17.73984735740686,
+   "52-Weeks": 17.73985584480831,
    "% Daily Chg": 0.30644939791771675,
    "Last Bar": "2026-12-28",
    "Spark": [
@@ -646,7 +646,7 @@
    "Equal Weight Industry Group": "Financial",
    "Ticker": "RSPF",
    "Price": 80.0999984741211,
-   "52-Weeks": 17.24208591935867,
+   "52-Weeks": 17.242099011922125,
    "% Daily Chg": -0.037437639242643796,
    "Last Bar": "2026-12-28",
    "Spark": [
@@ -806,7 +806,7 @@
    "Equal Weight Industry Group": "Consumer Staples",
    "Ticker": "RSPS",
    "Price": 31.729999542236328,
-   "52-Weeks": 14.090052746987377,
+   "52-Weeks": 14.090060373516938,
    "% Daily Chg": 0.3796233140390028,
    "Last Bar": "2026-12-28",
    "Spark": [
@@ -1006,7 +1006,7 @@
    "Equal Weight Industry Group": "Natural Resources",
    "Ticker": "GNR",
    "Price": 68.38999938964844,
-   "52-Weeks": 11.865626428508103,
+   "52-Weeks": 11.487152266989007,
    "% Daily Chg": 0.23449512654697066,
    "Last Bar": "2026-12-28",
    "Spark": [
@@ -1046,7 +1046,7 @@
    "Equal Weight Industry Group": "Industrial",
    "Ticker": "RSPN",
    "Price": 61.630001068115234,
-   "52-Weeks": 11.35744966452474,
+   "52-Weeks": 11.357442006876118,
    "% Daily Chg": 0.03246300530033017,
    "Last Bar": "2026-12-28",
    "Spark": [
@@ -1126,7 +1126,7 @@
    "Equal Weight Industry Group": "Consumer Discretionary",
    "Ticker": "RSPD",
    "Price": 55.11000061035156,
-   "52-Weeks": 8.805595450181485,
+   "52-Weeks": 8.805587560439347,
    "% Daily Chg": -0.10875033638758046,
    "Last Bar": "2026-12-28",
    "Spark": [
