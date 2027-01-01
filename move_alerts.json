@@ -1,5 +1,5 @@
 {
- "run_time_ist": "2027-01-01 06:43 PM IST",
+ "run_time_ist": "2027-01-01 11:39 PM IST",
  "elapsed_frac": 1.0,
  "market_open": false,
  "universe": "Nifty 500 (NSE constituents file)",
@@ -80,7 +80,7 @@
    {
     "name": "accumulation>=1.6",
     "days": 32761,
-    "hits": 6155,
+    "hits": 6156,
     "hit_rate": 0.1879,
     "lift": 1.01
    },
@@ -94,7 +94,7 @@
    {
     "name": "high-ATR name (>=3%)",
     "days": 64997,
-    "hits": 14879,
+    "hits": 14880,
     "hit_rate": 0.2289,
     "lift": 1.22
    }

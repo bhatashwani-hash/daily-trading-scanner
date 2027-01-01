@@ -1,6 +1,6 @@
 # ⚡ Nifty 500 — 10%+ Move Alerts
 
-**Run time:** Friday, January 01, 2027 06:43 PM IST  
+**Run time:** Friday, January 01, 2027 11:39 PM IST  
 **Market status:** market CLOSED — full-day data from the last session  
 **Universe:** Nifty 500 (NSE constituents file) · 499 stocks with usable data  
 
@@ -23,9 +23,9 @@
 | rvol>=2.5 up + uptrend | 1696 | 366 | 21.6% | 1.15x |
 | rvol>=2 breakout | 1928 | 404 | 20.9% | 1.12x |
 | near 52w-high + rvol>=2 | 1912 | 379 | 19.8% | 1.06x |
-| accumulation>=1.6 | 32761 | 6155 | 18.8% | 1.01x |
+| accumulation>=1.6 | 32761 | 6156 | 18.8% | 1.01x |
 | squeeze p<=10 alone | 9105 | 1449 | 15.9% | 0.85x |
-| high-ATR name (>=3%) | 64997 | 14879 | 22.9% | 1.22x |
+| high-ATR name (>=3%) | 64997 | 14880 | 22.9% | 1.22x |
 
 </details>
 
