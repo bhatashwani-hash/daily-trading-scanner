@@ -1,13 +1,13 @@
 # ⚡ Nifty 500 — 10%+ Move Alerts
 
-**Run time:** Thursday, December 31, 2026 11:22 PM IST  
+**Run time:** Friday, January 01, 2027 06:43 PM IST  
 **Market status:** market CLOSED — full-day data from the last session  
 **Universe:** Nifty 500 (NSE constituents file) · 499 stocks with usable data  
 
 > **Strategy (calibrated on this universe):** high-energy names (typical ATR ≥3%/day)
 > showing volume-surge ignition (RVOL ≥2.5x on an up day), plus trend, levels
 > (20-day-high break, 52-week-high proximity) and accumulation.
-> **Self-check (past 1y, matched base rate 19%):** ignition days hit +10% within 10 sessions **25%** of the time (660/2689, **1.31x lift**); inside an uptrend 25% (347/1366, 1.36x).
+> **Self-check (past 1y, matched base rate 19%):** ignition days hit +10% within 10 sessions **24%** of the time (661/2701, **1.31x lift**); inside an uptrend 25% (346/1368, 1.35x).
 > Entry idea: buy strength through the Trigger (prior 20-day high) with volume;
 > stop ≈ −4%; target +10%. Not investment advice.
 
@@ -15,83 +15,83 @@
 
 | Signal | Days | Hits | Hit rate | Lift |
 |---|---:|---:|---:|---:|
-| ignition (hi-ATR + rvol>=2.5 up) | 2689 | 660 | 24.5% | 1.31x |
-| ignition + uptrend | 1366 | 347 | 25.4% | 1.36x |
-| coil | 2254 | 392 | 17.4% | 0.93x |
-| coil+breakout | 154 | 27 | 17.5% | 0.94x |
-| rvol>=2.5 up day | 3507 | 744 | 21.2% | 1.13x |
-| rvol>=2.5 up + uptrend | 1692 | 367 | 21.7% | 1.16x |
-| rvol>=2 breakout | 1927 | 404 | 21.0% | 1.12x |
-| near 52w-high + rvol>=2 | 1902 | 379 | 19.9% | 1.06x |
-| accumulation>=1.6 | 32758 | 6156 | 18.8% | 1.0x |
-| squeeze p<=10 alone | 9120 | 1454 | 15.9% | 0.85x |
-| high-ATR name (>=3%) | 64751 | 14855 | 22.9% | 1.23x |
+| ignition (hi-ATR + rvol>=2.5 up) | 2701 | 661 | 24.5% | 1.31x |
+| ignition + uptrend | 1368 | 346 | 25.3% | 1.35x |
+| coil | 2268 | 388 | 17.1% | 0.92x |
+| coil+breakout | 155 | 27 | 17.4% | 0.93x |
+| rvol>=2.5 up day | 3519 | 745 | 21.2% | 1.13x |
+| rvol>=2.5 up + uptrend | 1696 | 366 | 21.6% | 1.15x |
+| rvol>=2 breakout | 1928 | 404 | 20.9% | 1.12x |
+| near 52w-high + rvol>=2 | 1912 | 379 | 19.8% | 1.06x |
+| accumulation>=1.6 | 32761 | 6155 | 18.8% | 1.01x |
+| squeeze p<=10 alone | 9105 | 1449 | 15.9% | 0.85x |
+| high-ATR name (>=3%) | 64997 | 14879 | 22.9% | 1.22x |
 
 </details>
 
-## 🔥 READY (2) — setup complete — watch the trigger
+## 🔥 READY (4) — setup complete — watch the trigger
 
 | Stock | Price ₹ | Score | RVOL | Squeeze | To 20D Hi | Trigger ₹ | Why |
 |---|---:|---:|---:|---:|---:|---:|---|
-| **JYOTICNC** | 1,229.8 | **74** | 1.7x | p6 | -0.6% | 1,222.9 | very high-energy name (typical ATR 4.3%/day); uptrend: price > rising 50-DMA > 200-DMA; breaking the 20-day high NOW |
-| **TBOTEK** | 1,660.6 | **73** | 6.0x | p37 | -0.7% | 1,648.4 | high-energy name (typical ATR 3.7%/day); ignition: volume 6.0x average on an up day; breaking the 20-day high NOW |
+| **MEESHO** | 289.1 | **90** | 2.7x | p18 | -1.4% | 285.0 | very high-energy name (typical ATR 4.3%/day); ignition: volume 2.7x average on an up day; uptrend: price > rising 50-DMA > 200-DMA |
+| **AFFLE** | 1,681.1 | **85** | 7.5x | p59 | -1.6% | 1,654.0 | high-energy name (typical ATR 3.4%/day); ignition: volume 7.5x average on an up day; uptrend: price > rising 50-DMA > 200-DMA |
+| **URBANCO** | 212.6 | **74** | 1.6x | p32 | -1.8% | 208.9 | very high-energy name (typical ATR 4.2%/day); uptrend: price > rising 50-DMA > 200-DMA; breaking the 20-day high NOW |
+| **EICHERMOT** | 8,846.0 | **70** | 3.6x | p14 | -3.6% | 8,530.0 | ignition: volume 3.6x average on an up day; uptrend: price > rising 50-DMA > 200-DMA; breaking the 20-day high NOW |
 
-## 🌱 SETUP (22) — base forming — needs confirmation
-
-| Stock | Price ₹ | Score | RVOL | Squeeze | To 20D Hi | Trigger ₹ | Why |
-|---|---:|---:|---:|---:|---:|---:|---|
-| **DOMS** | 2,152.2 | **66** | 5.7x | p90 | +19.0% | 2,562.0 | high-energy name (typical ATR 3.1%/day); ignition: volume 5.7x average on an up day; price above a rising 50-DMA |
-| **AEGISLOG** | 1,660.6 | **66** | 0.9x | p74 | -1.7% | 1,633.0 | very high-energy name (typical ATR 4.8%/day); uptrend: price > rising 50-DMA > 200-DMA; breaking the 20-day high NOW |
-| **GALLANTT** | 524.3 | **64** | 14.0x | p27 | +9.2% | 572.4 | very high-energy name (typical ATR 4.3%/day); ignition: volume 14.0x average on an up day; accumulation (up/down volume 1.7) |
-| **VIJAYA** | 1,595.1 | **64** | 2.4x | p10 | +4.3% | 1,663.2 | high-energy name (typical ATR 3.5%/day); volume 2.4x average on an up day; uptrend: price > rising 50-DMA > 200-DMA |
-| **GABRIEL** | 1,545.4 | **63** | 0.9x | p6 | -0.1% | 1,543.6 | very high-energy name (typical ATR 4.2%/day); uptrend: price > rising 50-DMA > 200-DMA; breaking the 20-day high NOW |
-| **ABBOTINDIA** | 27,390.0 | **62** | 5.3x | p38 | +4.5% | 28,620.0 | ignition: volume 5.4x average on an up day; uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
-| **TEJASNET** | 402.3 | **61** | 4.2x | p12 | +12.8% | 453.6 | very high-energy name (typical ATR 4.5%/day); ignition: volume 4.2x average on an up day |
-| **MEESHO** | 278.0 | **61** | 0.9x | p5 | +0.2% | 278.4 | very high-energy name (typical ATR 4.3%/day); uptrend: price > rising 50-DMA > 200-DMA; 0.2% under the 20-day high |
-| **ETERNAL** | 417.0 | **60** | 0.6x | p52 | -0.4% | 415.5 | high-energy name (typical ATR 3.1%/day); uptrend: price > rising 50-DMA > 200-DMA; breaking the 20-day high NOW |
-| **FORCEMOT** | 27,200.0 | **60** | 0.6x | p71 | -0.4% | 27,100.0 | high-energy name (typical ATR 3.8%/day); uptrend: price > rising 50-DMA > 200-DMA; breaking the 20-day high NOW |
-| **ENDURANCE** | 3,148.6 | **60** | 0.6x | p100 | -0.4% | 3,136.7 | high-energy name (typical ATR 3.2%/day); uptrend: price > rising 50-DMA > 200-DMA; breaking the 20-day high NOW |
-| **HINDCOPPER** | 372.1 | **58** | 19.3x | p58 | +12.0% | 416.8 | high-energy name (typical ATR 3.6%/day); ignition: volume 19.3x average on an up day; accumulation (up/down volume 1.8) |
-| **RRKABEL** | 1,573.5 | **58** | 5.3x | p31 | +15.1% | 1,811.0 | very high-energy name (typical ATR 4.2%/day); ignition: volume 5.3x average on an up day |
-| **TORNTPOWER** | 1,254.5 | **58** | 2.8x | p29 | -2.5% | 1,222.6 | energetic name (typical ATR 2.9%/day); ignition: volume 2.8x average on an up day; breaking the 20-day high NOW |
-| **SANSERA** | 5,486.9 | **58** | 1.1x | p8 | +2.3% | 5,611.0 | very high-energy name (typical ATR 4.2%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
-| **ENGINERSIN** | 338.8 | **58** | 0.7x | p49 | +2.5% | 347.4 | very high-energy name (typical ATR 4.0%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
-| **URBANCO** | 204.4 | **58** | 0.6x | p20 | +2.2% | 208.9 | very high-energy name (typical ATR 4.2%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
-| **MOTILALOFS** | 1,352.0 | **55** | 0.8x | p19 | +0.5% | 1,358.9 | high-energy name (typical ATR 3.4%/day); uptrend: price > rising 50-DMA > 200-DMA; 0.5% under the 20-day high |
-| **RKFORGE** | 915.2 | **55** | 0.8x | p58 | +1.7% | 930.9 | high-energy name (typical ATR 3.5%/day); uptrend: price > rising 50-DMA > 200-DMA; 1.7% under the 20-day high |
-| **GROWW** | 249.0 | **55** | 0.7x | p23 | +2.0% | 253.9 | high-energy name (typical ATR 3.6%/day); uptrend: price > rising 50-DMA > 200-DMA; 2.0% under the 20-day high |
-| **HONASA** | 582.0 | **55** | 0.6x | p46 | +0.4% | 584.2 | high-energy name (typical ATR 3.5%/day); uptrend: price > rising 50-DMA > 200-DMA; 0.4% under the 20-day high |
-| **SHRIPISTON** | 4,750.5 | **55** | 0.5x | p74 | +1.9% | 4,840.0 | high-energy name (typical ATR 3.7%/day); uptrend: price > rising 50-DMA > 200-DMA; 1.9% under the 20-day high |
-
-## 👀 WATCH (51) — early — on the radar
+## 🌱 SETUP (20) — base forming — needs confirmation
 
 | Stock | Price ₹ | Score | RVOL | Squeeze | To 20D Hi | Trigger ₹ | Why |
 |---|---:|---:|---:|---:|---:|---:|---|
-| **AETHER** | 2,109.7 | **54** | 0.6x | p55 | +4.2% | 2,198.0 | very high-energy name (typical ATR 4.0%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
-| **INOXINDIA** | 2,658.8 | **54** | 0.3x | p84 | +4.7% | 2,783.9 | very high-energy name (typical ATR 4.3%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
-| **CEMPRO** | 1,355.6 | **53** | 1.7x | p37 | +5.6% | 1,431.8 | very high-energy name (typical ATR 4.5%/day); uptrend: price > rising 50-DMA > 200-DMA |
-| **KEI** | 3,718.0 | **52** | 4.6x | p32 | +7.3% | 3,990.0 | high-energy name (typical ATR 3.5%/day); ignition: volume 4.6x average on an up day |
-| **ICICIGI** | 1,733.3 | **52** | 2.3x | p4 | -0.3% | 1,728.8 | volume 2.3x average on an up day; price above a rising 50-DMA; breaking the 20-day high NOW |
-| **PPLPHARMA** | 270.4 | **52** | 0.9x | p32 | +2.2% | 276.4 | high-energy name (typical ATR 3.6%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
-| **SONACOMS** | 1,034.0 | **52** | 0.9x | p28 | +0.0% | 1,034.0 | energetic name (typical ATR 2.9%/day); uptrend: price > rising 50-DMA > 200-DMA; breaking the 20-day high NOW |
-| **STARHEALTH** | 639.8 | **52** | 0.9x | p69 | +2.5% | 656.0 | high-energy name (typical ATR 3.1%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
-| **CRAFTSMAN** | 14,001.0 | **52** | 0.8x | p63 | +2.8% | 14,397.0 | high-energy name (typical ATR 3.6%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
-| **COFORGE** | 2,290.0 | **52** | 0.7x | p21 | +2.8% | 2,353.0 | high-energy name (typical ATR 3.7%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
-| **POLYMED** | 1,935.5 | **52** | 0.5x | p99 | +3.9% | 2,010.4 | high-energy name (typical ATR 3.7%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
-| **MINDACORP** | 816.2 | **52** | 0.3x | p86 | +2.9% | 839.8 | high-energy name (typical ATR 3.5%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
-| **CPPLUS** | 4,579.5 | **51** | 1.7x | p11 | +5.9% | 4,848.5 | very high-energy name (typical ATR 4.6%/day); uptrend: price > rising 50-DMA > 200-DMA; accumulation (up/down volume 2.1) |
-| **RUBICON** | 2,128.6 | **51** | 1.5x | p34 | +5.7% | 2,249.0 | very high-energy name (typical ATR 4.1%/day); uptrend: price > rising 50-DMA > 200-DMA; accumulation (up/down volume 2.5) |
-| **JAINREC** | 307.2 | **51** | 1.4x | p56 | +1.6% | 312.0 | very high-energy name (typical ATR 4.1%/day); price above a rising 50-DMA; 1.6% under the 20-day high |
-| **DATAPATTNS** | 5,075.0 | **51** | 0.5x | p73 | +6.2% | 5,390.0 | very high-energy name (typical ATR 4.6%/day); uptrend: price > rising 50-DMA > 200-DMA; accumulation (up/down volume 2.3) |
-| **WELSPUNLIV** | 271.6 | **51** | 0.5x | p34 | +11.5% | 302.9 | very high-energy name (typical ATR 4.1%/day); uptrend: price > rising 50-DMA > 200-DMA; accumulation (up/down volume 2.3) |
-| **COHANCE** | 597.8 | **51** | 0.3x | p61 | +5.4% | 630.0 | very high-energy name (typical ATR 4.3%/day); uptrend: price > rising 50-DMA > 200-DMA; accumulation (up/down volume 3.3) |
-| **KFINTECH** | 995.0 | **49** | 0.8x | p0 | +3.3% | 1,028.0 | high-energy name (typical ATR 3.2%/day); uptrend: price > rising 50-DMA > 200-DMA; accumulation (up/down volume 2.0) |
-| **KPRMILL** | 1,243.4 | **49** | 0.7x | p0 | +2.7% | 1,277.0 | high-energy name (typical ATR 3.4%/day); uptrend: price > rising 50-DMA > 200-DMA; accumulation (up/down volume 1.9) |
-| **VEDL** | 229.0 | **48** | 3.2x | p43 | +8.3% | 248.0 | high-energy name (typical ATR 3.1%/day); ignition: volume 3.2x average on an up day |
-| **NATIONALUM** | 283.6 | **48** | 2.6x | p19 | +10.0% | 312.0 | high-energy name (typical ATR 3.4%/day); ignition: volume 2.6x average on an up day |
-| **GLAND** | 3,377.0 | **48** | 1.0x | p4 | +4.7% | 3,533.9 | high-energy name (typical ATR 3.2%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
-| **FRACTAL** | 849.9 | **48** | 0.9x | p5 | +2.8% | 874.0 | very high-energy name (typical ATR 4.2%/day); price above a rising 50-DMA; accumulation (up/down volume 1.6) |
-| **FLUOROCHEM** | 5,527.1 | **48** | 0.7x | p46 | +4.0% | 5,750.0 | high-energy name (typical ATR 3.4%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
+| **FORCEMOT** | 28,100.0 | **68** | 1.6x | p71 | -3.1% | 27,220.0 | high-energy name (typical ATR 3.8%/day); uptrend: price > rising 50-DMA > 200-DMA; breaking the 20-day high NOW |
+| **RKFORGE** | 939.2 | **68** | 1.5x | p58 | -0.9% | 930.9 | high-energy name (typical ATR 3.5%/day); uptrend: price > rising 50-DMA > 200-DMA; breaking the 20-day high NOW |
+| **AEGISLOG** | 1,670.3 | **66** | 0.6x | p77 | -0.1% | 1,668.0 | very high-energy name (typical ATR 4.8%/day); uptrend: price > rising 50-DMA > 200-DMA; breaking the 20-day high NOW |
+| **CUPID** | 210.2 | **64** | 10.0x | p100 | +126.0% | 475.0 | very high-energy name (typical ATR 4.6%/day); ignition: volume 10.0x average on an up day; accumulation (up/down volume 1.8) |
+| **ENGINERSIN** | 341.2 | **61** | 0.5x | p53 | +1.8% | 347.4 | very high-energy name (typical ATR 4.0%/day); uptrend: price > rising 50-DMA > 200-DMA; 1.8% under the 20-day high |
+| **BEML** | 2,528.5 | **60** | 1.9x | p8 | +3.1% | 2,607.0 | high-energy name (typical ATR 3.7%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
+| **PPLPHARMA** | 277.0 | **60** | 1.2x | p32 | -0.2% | 276.4 | high-energy name (typical ATR 3.6%/day); uptrend: price > rising 50-DMA > 200-DMA; breaking the 20-day high NOW |
+| **MOTILALOFS** | 1,390.0 | **60** | 1.0x | p31 | -2.2% | 1,358.9 | high-energy name (typical ATR 3.4%/day); uptrend: price > rising 50-DMA > 200-DMA; breaking the 20-day high NOW |
+| **HONASA** | 604.8 | **60** | 0.8x | p61 | -3.4% | 584.4 | high-energy name (typical ATR 3.5%/day); uptrend: price > rising 50-DMA > 200-DMA; breaking the 20-day high NOW |
+| **ETERNAL** | 418.0 | **60** | 0.6x | p46 | -0.2% | 417.0 | high-energy name (typical ATR 3.1%/day); uptrend: price > rising 50-DMA > 200-DMA; breaking the 20-day high NOW |
+| **ZYDUSWELL** | 439.5 | **58** | 44.2x | p32 | +6.7% | 469.0 | high-energy name (typical ATR 3.8%/day); ignition: volume 44.2x average on an up day; accumulation (up/down volume 5.1) |
+| **JBMA** | 456.1 | **58** | 5.7x | p79 | +12.5% | 513.0 | high-energy name (typical ATR 3.4%/day); ignition: volume 5.7x average on an up day; accumulation (up/down volume 1.7) |
+| **AETHER** | 2,150.5 | **58** | 0.7x | p60 | +2.2% | 2,198.0 | very high-energy name (typical ATR 4.0%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
+| **JYOTICNC** | 1,208.7 | **58** | 0.6x | p4 | +2.3% | 1,236.5 | very high-energy name (typical ATR 4.3%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
+| **GABRIEL** | 1,545.6 | **58** | 0.4x | p7 | +0.3% | 1,550.7 | very high-energy name (typical ATR 4.2%/day); uptrend: price > rising 50-DMA > 200-DMA; 0.3% under the 20-day high |
+| **SANSERA** | 5,403.0 | **58** | 0.4x | p6 | +3.9% | 5,611.0 | very high-energy name (typical ATR 4.2%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
+| **STARHEALTH** | 650.5 | **55** | 0.9x | p65 | +0.8% | 656.0 | high-energy name (typical ATR 3.1%/day); uptrend: price > rising 50-DMA > 200-DMA; 0.9% under the 20-day high |
+| **GROWW** | 248.9 | **55** | 0.6x | p21 | +2.0% | 253.9 | high-energy name (typical ATR 3.5%/day); uptrend: price > rising 50-DMA > 200-DMA; 2.0% under the 20-day high |
+| **POLYMED** | 2,000.6 | **55** | 0.5x | p99 | +0.5% | 2,010.4 | high-energy name (typical ATR 3.7%/day); uptrend: price > rising 50-DMA > 200-DMA; 0.5% under the 20-day high |
+| **ENDURANCE** | 3,151.3 | **55** | 0.3x | p99 | +0.8% | 3,175.0 | high-energy name (typical ATR 3.2%/day); uptrend: price > rising 50-DMA > 200-DMA; 0.8% under the 20-day high |
 
-_...and 26 more not shown._
+## 👀 WATCH (43) — early — on the radar
+
+| Stock | Price ₹ | Score | RVOL | Squeeze | To 20D Hi | Trigger ₹ | Why |
+|---|---:|---:|---:|---:|---:|---:|---|
+| **RUBICON** | 2,151.6 | **54** | 0.4x | p33 | +4.5% | 2,249.0 | very high-energy name (typical ATR 4.1%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
+| **FLUOROCHEM** | 5,592.0 | **52** | 0.4x | p17 | +2.8% | 5,750.0 | high-energy name (typical ATR 3.4%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
+| **NEULANDLAB** | 23,305.0 | **52** | 0.3x | p38 | +3.0% | 24,000.0 | high-energy name (typical ATR 3.6%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
+| **NYKAA** | 388.2 | **52** | 0.3x | p43 | -0.3% | 387.0 | energetic name (typical ATR 2.8%/day); uptrend: price > rising 50-DMA > 200-DMA; breaking the 20-day high NOW |
+| **LENSKART** | 730.0 | **52** | 0.3x | p4 | +2.0% | 745.0 | high-energy name (typical ATR 3.4%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
+| **COFORGE** | 2,271.2 | **52** | 0.2x | p6 | +3.6% | 2,353.0 | high-energy name (typical ATR 3.7%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
+| **SHRIPISTON** | 4,716.7 | **52** | 0.2x | p75 | +2.6% | 4,840.0 | high-energy name (typical ATR 3.7%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
+| **CPPLUS** | 4,495.1 | **51** | 0.8x | p11 | +7.9% | 4,848.5 | very high-energy name (typical ATR 4.6%/day); uptrend: price > rising 50-DMA > 200-DMA; accumulation (up/down volume 1.8) |
+| **AEGISVOPAK** | 315.0 | **51** | 0.6x | p0 | +5.7% | 332.9 | very high-energy name (typical ATR 4.7%/day); uptrend: price > rising 50-DMA > 200-DMA; accumulation (up/down volume 1.8) |
+| **PWL** | 144.0 | **51** | 0.6x | p5 | +4.7% | 150.8 | very high-energy name (typical ATR 4.7%/day); uptrend: price > rising 50-DMA > 200-DMA; accumulation (up/down volume 2.7) |
+| **JAINREC** | 307.0 | **51** | 0.5x | p59 | +1.6% | 312.0 | very high-energy name (typical ATR 4.1%/day); price above a rising 50-DMA; 1.6% under the 20-day high |
+| **BBOX** | 1,051.1 | **51** | 0.3x | p57 | +10.8% | 1,165.0 | very high-energy name (typical ATR 5.0%/day); uptrend: price > rising 50-DMA > 200-DMA; accumulation (up/down volume 2.8) |
+| **DATAPATTNS** | 5,065.0 | **51** | 0.3x | p68 | +6.4% | 5,390.0 | very high-energy name (typical ATR 4.6%/day); uptrend: price > rising 50-DMA > 200-DMA; accumulation (up/down volume 2.2) |
+| **INOXINDIA** | 2,569.7 | **51** | 0.3x | p81 | +8.3% | 2,783.9 | very high-energy name (typical ATR 4.3%/day); uptrend: price > rising 50-DMA > 200-DMA; accumulation (up/down volume 4.8) |
+| **COHANCE** | 593.5 | **51** | 0.1x | p59 | +6.2% | 630.0 | very high-energy name (typical ATR 4.3%/day); uptrend: price > rising 50-DMA > 200-DMA; accumulation (up/down volume 1.9) |
+| **DHOOTTRANS** | 1,879.0 | **50** | 0.3x | p64 | +4.1% | 1,955.5 | very high-energy name (typical ATR 5.2%/day); price above a rising 50-DMA; within 5% of 52-week high (no overhead supply) |
+| **KPRMILL** | 1,245.9 | **49** | 0.5x | p0 | +2.5% | 1,277.0 | high-energy name (typical ATR 3.4%/day); uptrend: price > rising 50-DMA > 200-DMA; accumulation (up/down volume 1.9) |
+| **KFINTECH** | 999.0 | **49** | 0.4x | p0 | +2.9% | 1,028.0 | high-energy name (typical ATR 3.2%/day); uptrend: price > rising 50-DMA > 200-DMA; accumulation (up/down volume 2.3) |
+| **CLEANMAX** | 1,308.5 | **49** | 0.2x | p5 | +3.0% | 1,348.0 | very high-energy name (typical ATR 5.0%/day); uptrend: price > rising 50-DMA > 200-DMA |
+| **CRAFTSMAN** | 13,788.0 | **48** | 0.9x | p61 | +4.4% | 14,397.0 | high-energy name (typical ATR 3.6%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
+| **PERSISTENT** | 6,240.0 | **48** | 0.6x | p15 | +4.2% | 6,505.0 | high-energy name (typical ATR 3.2%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
+| **GLAND** | 3,378.3 | **48** | 0.6x | p0 | +4.5% | 3,531.0 | high-energy name (typical ATR 3.2%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
+| **MINDACORP** | 803.5 | **48** | 0.5x | p85 | +4.5% | 839.8 | high-energy name (typical ATR 3.5%/day); uptrend: price > rising 50-DMA > 200-DMA; within 5% of 52-week high (no overhead supply) |
+| **WELSPUNLIV** | 266.3 | **48** | 0.3x | p35 | +13.7% | 302.9 | very high-energy name (typical ATR 4.1%/day); uptrend: price > rising 50-DMA > 200-DMA; accumulation (up/down volume 2.1) |
+| **ITCHOTELS** | 203.7 | **47** | 0.6x | p4 | +1.8% | 207.3 | energetic name (typical ATR 2.8%/day); uptrend: price > rising 50-DMA > 200-DMA; 1.8% under the 20-day high |
+
+_...and 18 more not shown._
 
