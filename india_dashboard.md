@@ -1,37 +1,33 @@
 # 🇮🇳 Indian Stocks Dashboard — High RVOL & Breakouts
 
-**Run time:** Thursday, December 31, 2026 06:14 PM IST  
+**Run time:** Friday, January 01, 2027 06:42 PM IST  
 **Market status:** market CLOSED — full-day data from the last session  
-**Universe:** Nifty 200 (NSE constituents file) · 199 scanned  
+**Universe:** Nifty 200 (NSE constituents file) · 200 scanned  
 **RVOL** = today's volume ÷ (20-day avg volume × fraction of session elapsed)
 
 ## 🚀 High RVOL + Breakout (2)
 
 | Stock | Price ₹ | % Chg | RVOL | Breakout | Off 52W Low |
 |---|---:|---:|---:|---|---:|
-| YESBANK | 21.0 | 🔴 -4.54% | **2.9x** | 20D High | 39% |
-| ICICIGI | 1,733.3 | 🟢 +2.98% | **2.3x** | 20D High | 22% |
+| EICHERMOT | 8,846.0 | 🟢 +4.25% | **3.6x** | 52W High | 39% |
+| MEESHO | 289.1 | 🟢 +4.03% | **2.7x** | 52W High | 130% |
 
-## 📈 Other Breakouts (5)
-
-| Stock | Price ₹ | % Chg | RVOL | Breakout | Off 52W Low |
-|---|---:|---:|---:|---|---:|
-| MEESHO | 278.0 | 🟢 +1.31% | **0.9x** | 52W High | 121% |
-| ETERNAL | 417.0 | 🟢 +0.85% | **0.6x** | 52W High | 96% |
-| MRF | 135,025.0 | 🟢 +1.04% | **1.5x** | 20D High | 17% |
-| POWERGRID | 272.9 | 🔴 -0.29% | **1.0x** | 20D High | 14% |
-| IOC | 147.3 | 🟢 +0.50% | **0.8x** | 20D High | 20% |
-
-## 🔊 High RVOL (≥2x), No Breakout Yet (7)
+## 📈 Other Breakouts (7)
 
 | Stock | Price ₹ | % Chg | RVOL | Breakout | Off 52W Low |
 |---|---:|---:|---:|---|---:|
-| HINDCOPPER | 372.1 | 🟢 +6.91% | **19.3x** | — | 8% |
-| POLYCAB | 7,300.0 | 🟢 +8.16% | **9.2x** | — | 10% |
-| KEI | 3,718.0 | 🟢 +7.63% | **4.6x** | — | 10% |
-| ASTRAL | 1,105.0 | 🔴 -1.78% | **3.2x** | — | 2% |
-| VEDL | 229.0 | 🟢 +5.34% | **3.2x** | — | 6% |
-| PATANJALI | 254.0 | 🟢 +11.18% | **2.7x** | — | 16% |
-| NATIONALUM | 283.6 | 🟢 +4.48% | **2.6x** | — | 6% |
+| MOTILALOFS | 1,390.0 | 🟢 +2.81% | **1.0x** | 52W High | 126% |
+| ETERNAL | 418.0 | 🟢 +0.23% | **0.6x** | 52W High | 97% |
+| NYKAA | 388.2 | 🟢 +0.69% | **0.3x** | 52W High | 67% |
+| MRF | 134,870.0 | 🔴 -0.11% | **1.1x** | 20D High | 17% |
+| BAJAJ-AUTO | 10,845.0 | 🟢 +0.05% | **0.8x** | 20D High | 28% |
+| POLICYBZR | 1,276.0 | 🟢 +0.75% | **0.6x** | 20D High | 39% |
+| ICICIGI | 1,726.7 | 🔴 -0.38% | **0.2x** | 20D High | 22% |
 
-**No data (1):** AMBUJACEM
+## 🔊 High RVOL (≥2x), No Breakout Yet (3)
+
+| Stock | Price ₹ | % Chg | RVOL | Breakout | Off 52W Low |
+|---|---:|---:|---:|---|---:|
+| PATANJALI | 271.0 | 🟢 +6.69% | **2.9x** | — | 24% |
+| DMART | 3,486.5 | 🟢 +0.19% | **2.9x** | — | 12% |
+| HYUNDAI | 1,820.1 | 🟢 +0.12% | **2.5x** | — | 11% |
